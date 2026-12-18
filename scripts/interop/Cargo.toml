@@ -10,4 +10,4 @@ path = "peer.rs"
 
 [dependencies]
 pgp = { version = "=0.22.1", features = ["pqc"] }
-rand = "=0.8.8"
+rand = "=0.10.5"
