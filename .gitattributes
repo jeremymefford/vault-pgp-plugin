@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.asc -text
+*.json linguist-generated=true
+*.lock linguist-generated=true

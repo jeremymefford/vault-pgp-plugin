@@ -1,0 +1,243 @@
+{
+  "arch": "arm64",
+  "audit": "file",
+  "cpus": 10,
+  "diagnostics": {
+    "audit_errors": {},
+    "matching_audit_records": {},
+    "response_ids_500": 0,
+    "server_warnings_errors": {
+      "node1": {
+        "connection refused": 2,
+        "forwarding": 422,
+        "rpc error": 423,
+        "standby": 2,
+        "unclassified": 30
+      },
+      "node2": {
+        "forwarding": 340,
+        "rpc error": 343,
+        "standby": 1,
+        "unclassified": 23
+      },
+      "node3": {
+        "context canceled": 1,
+        "forwarding": 765,
+        "rpc error": 768,
+        "unclassified": 3
+      }
+    }
+  },
+  "ok": true,
+  "os": "Darwin",
+  "plugin_sha256": "e0ac80da9a32783545d191ee7c00c266fdfb7cca20358284176e1a79f33f172f",
+  "raw": [
+    {
+      "all_ready_ms": 2470.6,
+      "causes_500": {
+        "local node not active but active cluster node not found": 35
+      },
+      "causes_503": {
+        "no active vault instance found": 2
+      },
+      "errors_after_grace": 0,
+      "errors_after_leader_ready": 204,
+      "errors_before_step": 0,
+      "families_500": {
+        "kv": 4,
+        "pgp": 31
+      },
+      "first_500_ms": 1138.4,
+      "ingress_500": {
+        "node1": 27,
+        "node3": 8
+      },
+      "last_500_ms": 1284.7,
+      "last_error_ms": 2324.9,
+      "new": "node2",
+      "old": "node1",
+      "operations_500": {
+        "decrypt": 2,
+        "decrypt-verify": 5,
+        "encrypt": 5,
+        "encrypt-keyring": 5,
+        "keys": 7,
+        "kv": 4,
+        "sign": 4,
+        "sign-encrypt": 2,
+        "verify": 1
+      },
+      "operations_503": {
+        "decrypt-verify": 1,
+        "keys": 1
+      },
+      "ready_ms": 1662.3,
+      "redirects": {
+        "to_node1": 197,
+        "to_node2": 294
+      },
+      "status": {
+        "307": 491,
+        "500": 35,
+        "503": 2
+      },
+      "successes": {
+        "kv": 1668,
+        "pgp": 13558
+      }
+    },
+    {
+      "all_ready_ms": 2752.5,
+      "causes_500": {
+        "local node not active but active cluster node not found": 45
+      },
+      "causes_503": {
+        "no active vault instance found": 8
+      },
+      "errors_after_grace": 0,
+      "errors_after_leader_ready": 182,
+      "errors_before_step": 0,
+      "families_500": {
+        "kv": 5,
+        "pgp": 40
+      },
+      "first_500_ms": 1153.8,
+      "ingress_500": {
+        "node2": 45
+      },
+      "last_500_ms": 1423.3,
+      "last_error_ms": 2482.5,
+      "new": "node1",
+      "old": "node2",
+      "operations_500": {
+        "decrypt": 6,
+        "decrypt-verify": 4,
+        "encrypt": 7,
+        "encrypt-keyring": 5,
+        "keys": 6,
+        "kv": 5,
+        "sign": 4,
+        "sign-encrypt": 4,
+        "verify": 4
+      },
+      "operations_503": {
+        "encrypt": 1,
+        "encrypt-keyring": 1,
+        "keys": 2,
+        "kv": 1,
+        "sign": 2,
+        "verify": 1
+      },
+      "ready_ms": 1903.6,
+      "redirects": {
+        "to_node1": 295,
+        "to_node2": 235
+      },
+      "status": {
+        "307": 530,
+        "500": 45,
+        "503": 8
+      },
+      "successes": {
+        "kv": 1813,
+        "pgp": 13982
+      }
+    },
+    {
+      "all_ready_ms": 2486.0,
+      "causes_500": {
+        "local node not active but active cluster node not found": 27
+      },
+      "causes_503": {},
+      "errors_after_grace": 0,
+      "errors_after_leader_ready": 191,
+      "errors_before_step": 0,
+      "families_500": {
+        "kv": 3,
+        "pgp": 24
+      },
+      "first_500_ms": 1123.4,
+      "ingress_500": {
+        "node1": 27
+      },
+      "last_500_ms": 1251.6,
+      "last_error_ms": 2298.1,
+      "new": "node2",
+      "old": "node1",
+      "operations_500": {
+        "decrypt": 2,
+        "decrypt-verify": 3,
+        "encrypt": 4,
+        "encrypt-keyring": 4,
+        "keys": 3,
+        "kv": 3,
+        "sign": 2,
+        "sign-encrypt": 4,
+        "verify": 2
+      },
+      "operations_503": {},
+      "ready_ms": 1660.2,
+      "redirects": {
+        "to_node1": 189,
+        "to_node2": 298
+      },
+      "status": {
+        "307": 487,
+        "500": 27
+      },
+      "successes": {
+        "kv": 1810,
+        "pgp": 14213
+      }
+    }
+  ],
+  "sdk": [
+    {
+      "errors": 0,
+      "http_status": {
+        "200": 14364,
+        "307": 98,
+        "500": 16
+      },
+      "max_ms": 3309,
+      "new": "node1",
+      "old": "node2",
+      "ready_ms": 1700.2,
+      "retried_successes": 24,
+      "successes": 14364
+    },
+    {
+      "errors": 0,
+      "http_status": {
+        "200": 14361,
+        "307": 98,
+        "500": 16
+      },
+      "max_ms": 3501,
+      "new": "node2",
+      "old": "node1",
+      "ready_ms": 1797.6,
+      "retried_successes": 24,
+      "successes": 14361
+    },
+    {
+      "errors": 0,
+      "http_status": {
+        "200": 14043,
+        "307": 97,
+        "500": 16
+      },
+      "max_ms": 3267,
+      "new": "node1",
+      "old": "node2",
+      "ready_ms": 1837.4,
+      "retried_successes": 24,
+      "successes": 14043
+    }
+  ],
+  "started_utc": "2026-12-17T19:57:40.030255+00:00",
+  "tls": true,
+  "vault": "v2.2.2+ent",
+  "version": "v0.5.0-dev",
+  "voters": 3
+}

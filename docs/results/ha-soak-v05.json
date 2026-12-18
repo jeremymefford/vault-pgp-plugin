@@ -1,0 +1,3332 @@
+{
+  "admin": {
+    "config": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 114.788,
+      "p50_ms": 62.3,
+      "p95_ms": 83.1,
+      "p99_ms": 95.8,
+      "successes": 360
+    },
+    "inventory": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 448.532,
+      "p50_ms": 362.2,
+      "p95_ms": 429.1,
+      "p99_ms": 445.0,
+      "successes": 180
+    },
+    "rotate": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 408.115,
+      "p50_ms": 303.2,
+      "p95_ms": 379.1,
+      "p99_ms": 408.2,
+      "successes": 60
+    }
+  },
+  "arch": "arm64",
+  "audit": "file",
+  "audit_bytes": 7323197856,
+  "by_node": {
+    "node1": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 449.914,
+      "p50_ms": 18.4,
+      "p95_ms": 35.6,
+      "p99_ms": 51.0,
+      "successes": 710497
+    },
+    "node2": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 465.627,
+      "p50_ms": 19.0,
+      "p95_ms": 36.4,
+      "p99_ms": 52.0,
+      "successes": 689801
+    },
+    "node3": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 467.154,
+      "p50_ms": 19.0,
+      "p95_ms": 36.5,
+      "p99_ms": 52.2,
+      "successes": 689794
+    }
+  },
+  "by_operation": {
+    "decrypt": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 423.076,
+      "p50_ms": 19.9,
+      "p95_ms": 34.2,
+      "p99_ms": 46.1,
+      "successes": 261262
+    },
+    "decrypt-verify": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 427.442,
+      "p50_ms": 21.5,
+      "p95_ms": 38.1,
+      "p99_ms": 54.1,
+      "successes": 261262
+    },
+    "encrypt": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 420.019,
+      "p50_ms": 14.8,
+      "p95_ms": 26.5,
+      "p99_ms": 39.0,
+      "successes": 261260
+    },
+    "encrypt-keyring": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 465.627,
+      "p50_ms": 26.1,
+      "p95_ms": 45.0,
+      "p99_ms": 66.0,
+      "successes": 261263
+    },
+    "keys": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 411.117,
+      "p50_ms": 13.4,
+      "p95_ms": 24.8,
+      "p99_ms": 40.1,
+      "successes": 261258
+    },
+    "sign": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 423.795,
+      "p50_ms": 20.2,
+      "p95_ms": 34.3,
+      "p99_ms": 47.3,
+      "successes": 261263
+    },
+    "sign-encrypt": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 467.154,
+      "p50_ms": 21.8,
+      "p95_ms": 38.1,
+      "p99_ms": 53.9,
+      "successes": 261262
+    },
+    "verify": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 419.153,
+      "p50_ms": 15.0,
+      "p95_ms": 26.8,
+      "p99_ms": 41.5,
+      "successes": 261262
+    }
+  },
+  "caught_up": true,
+  "clients": 24,
+  "cpus": 10,
+  "duration_seconds": 1800,
+  "elapsed_seconds": 1800.0274,
+  "foreground": {
+    "error_types": {},
+    "errors": 0,
+    "max_ms": 467.154,
+    "p50_ms": 18.8,
+    "p95_ms": 36.2,
+    "p99_ms": 51.8,
+    "successes": 2090092
+  },
+  "keys": 2000,
+  "minutes": {
+    "0": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 289.041,
+      "p50_ms": 12.9,
+      "p95_ms": 25.9,
+      "p99_ms": 43.7,
+      "successes": 100233
+    },
+    "1": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 324.631,
+      "p50_ms": 13.5,
+      "p95_ms": 22.5,
+      "p99_ms": 34.8,
+      "successes": 100374
+    },
+    "2": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 298.807,
+      "p50_ms": 13.5,
+      "p95_ms": 22.8,
+      "p99_ms": 34.2,
+      "successes": 100155
+    },
+    "3": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 330.864,
+      "p50_ms": 13.6,
+      "p95_ms": 23.2,
+      "p99_ms": 35.0,
+      "successes": 98951
+    },
+    "4": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 319.567,
+      "p50_ms": 14.8,
+      "p95_ms": 24.0,
+      "p99_ms": 35.2,
+      "successes": 92413
+    },
+    "5": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 325.607,
+      "p50_ms": 15.9,
+      "p95_ms": 25.6,
+      "p99_ms": 37.0,
+      "successes": 86294
+    },
+    "6": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 312.741,
+      "p50_ms": 15.9,
+      "p95_ms": 25.7,
+      "p99_ms": 39.1,
+      "successes": 85972
+    },
+    "7": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 278.253,
+      "p50_ms": 16.0,
+      "p95_ms": 26.1,
+      "p99_ms": 37.9,
+      "successes": 85333
+    },
+    "8": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 410.179,
+      "p50_ms": 17.1,
+      "p95_ms": 27.7,
+      "p99_ms": 43.7,
+      "successes": 79687
+    },
+    "9": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 359.169,
+      "p50_ms": 18.1,
+      "p95_ms": 28.7,
+      "p99_ms": 42.3,
+      "successes": 76479
+    },
+    "10": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 325.975,
+      "p50_ms": 18.1,
+      "p95_ms": 29.0,
+      "p99_ms": 43.1,
+      "successes": 75955
+    },
+    "11": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 310.094,
+      "p50_ms": 18.2,
+      "p95_ms": 29.3,
+      "p99_ms": 43.9,
+      "successes": 75272
+    },
+    "12": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 405.676,
+      "p50_ms": 19.5,
+      "p95_ms": 31.0,
+      "p99_ms": 45.8,
+      "successes": 70947
+    },
+    "13": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 350.361,
+      "p50_ms": 20.5,
+      "p95_ms": 32.6,
+      "p99_ms": 48.4,
+      "successes": 67599
+    },
+    "14": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 339.319,
+      "p50_ms": 20.7,
+      "p95_ms": 33.0,
+      "p99_ms": 48.6,
+      "successes": 67000
+    },
+    "15": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 319.669,
+      "p50_ms": 20.7,
+      "p95_ms": 33.4,
+      "p99_ms": 49.9,
+      "successes": 66566
+    },
+    "16": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 412.509,
+      "p50_ms": 22.0,
+      "p95_ms": 34.5,
+      "p99_ms": 51.0,
+      "successes": 63301
+    },
+    "17": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 432.588,
+      "p50_ms": 22.8,
+      "p95_ms": 35.8,
+      "p99_ms": 53.6,
+      "successes": 60949
+    },
+    "18": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 336.449,
+      "p50_ms": 23.2,
+      "p95_ms": 37.3,
+      "p99_ms": 58.0,
+      "successes": 59637
+    },
+    "19": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 358.689,
+      "p50_ms": 23.1,
+      "p95_ms": 36.6,
+      "p99_ms": 53.1,
+      "successes": 60189
+    },
+    "20": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 422.871,
+      "p50_ms": 24.3,
+      "p95_ms": 38.2,
+      "p99_ms": 55.5,
+      "successes": 57436
+    },
+    "21": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 381.138,
+      "p50_ms": 25.8,
+      "p95_ms": 41.4,
+      "p99_ms": 62.4,
+      "successes": 53827
+    },
+    "22": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 333.217,
+      "p50_ms": 25.4,
+      "p95_ms": 39.9,
+      "p99_ms": 58.9,
+      "successes": 55051
+    },
+    "23": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 385.861,
+      "p50_ms": 25.6,
+      "p95_ms": 41.5,
+      "p99_ms": 60.9,
+      "successes": 54071
+    },
+    "24": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 439.626,
+      "p50_ms": 26.8,
+      "p95_ms": 41.8,
+      "p99_ms": 62.0,
+      "successes": 52174
+    },
+    "25": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 337.61,
+      "p50_ms": 27.8,
+      "p95_ms": 43.0,
+      "p99_ms": 64.5,
+      "successes": 50556
+    },
+    "26": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 410.979,
+      "p50_ms": 27.9,
+      "p95_ms": 43.9,
+      "p99_ms": 66.1,
+      "successes": 49949
+    },
+    "27": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 416.093,
+      "p50_ms": 27.8,
+      "p95_ms": 43.9,
+      "p99_ms": 66.3,
+      "successes": 50070
+    },
+    "28": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 467.154,
+      "p50_ms": 29.2,
+      "p95_ms": 46.7,
+      "p99_ms": 72.9,
+      "successes": 47263
+    },
+    "29": {
+      "error_types": {},
+      "errors": 0,
+      "max_ms": 378.336,
+      "p50_ms": 30.1,
+      "p95_ms": 48.3,
+      "p99_ms": 72.3,
+      "successes": 46389
+    }
+  },
+  "ok": true,
+  "ops_per_second": 1161.14,
+  "os": "Darwin",
+  "plugin_sha256": "e0ac80da9a32783545d191ee7c00c266fdfb7cca20358284176e1a79f33f172f",
+  "post_checks": true,
+  "profile": "pqc-hybrid",
+  "rss": [
+    {
+      "at_s": 0.02,
+      "audit_bytes": 8925051,
+      "other_cpu_pct": 153.9,
+      "plugin_total_kib": 47888,
+      "vault_total_kib": 1520176,
+      "workload_cpu_pct": 137.6
+    },
+    {
+      "at_s": 5.01,
+      "audit_bytes": 27859390,
+      "other_cpu_pct": 182.0,
+      "plugin_total_kib": 69376,
+      "vault_total_kib": 1553824,
+      "workload_cpu_pct": 446.4
+    },
+    {
+      "at_s": 10.01,
+      "audit_bytes": 52970896,
+      "other_cpu_pct": 43.0,
+      "plugin_total_kib": 74048,
+      "vault_total_kib": 1554784,
+      "workload_cpu_pct": 606.1
+    },
+    {
+      "at_s": 15.0,
+      "audit_bytes": 85713416,
+      "other_cpu_pct": 35.5,
+      "plugin_total_kib": 76832,
+      "vault_total_kib": 1555936,
+      "workload_cpu_pct": 763.6
+    },
+    {
+      "at_s": 20.01,
+      "audit_bytes": 116270034,
+      "other_cpu_pct": 44.1,
+      "plugin_total_kib": 77600,
+      "vault_total_kib": 1557008,
+      "workload_cpu_pct": 772.7
+    },
+    {
+      "at_s": 25.01,
+      "audit_bytes": 150029840,
+      "other_cpu_pct": 86.5,
+      "plugin_total_kib": 80304,
+      "vault_total_kib": 1557504,
+      "workload_cpu_pct": 761.4
+    },
+    {
+      "at_s": 30.01,
+      "audit_bytes": 178018828,
+      "other_cpu_pct": 49.2,
+      "plugin_total_kib": 112208,
+      "vault_total_kib": 1562944,
+      "workload_cpu_pct": 727.9
+    },
+    {
+      "at_s": 35.01,
+      "audit_bytes": 208646946,
+      "other_cpu_pct": 46.1,
+      "plugin_total_kib": 113632,
+      "vault_total_kib": 1563440,
+      "workload_cpu_pct": 781.7
+    },
+    {
+      "at_s": 40.01,
+      "audit_bytes": 237510775,
+      "other_cpu_pct": 111.4,
+      "plugin_total_kib": 114224,
+      "vault_total_kib": 1565840,
+      "workload_cpu_pct": 766.3
+    },
+    {
+      "at_s": 45.01,
+      "audit_bytes": 268479556,
+      "other_cpu_pct": 39.7,
+      "plugin_total_kib": 120272,
+      "vault_total_kib": 1566240,
+      "workload_cpu_pct": 805.2
+    },
+    {
+      "at_s": 50.01,
+      "audit_bytes": 298442712,
+      "other_cpu_pct": 46.2,
+      "plugin_total_kib": 122928,
+      "vault_total_kib": 1566592,
+      "workload_cpu_pct": 777.9
+    },
+    {
+      "at_s": 55.01,
+      "audit_bytes": 328801506,
+      "other_cpu_pct": 108.9,
+      "plugin_total_kib": 122960,
+      "vault_total_kib": 1567984,
+      "workload_cpu_pct": 755.8
+    },
+    {
+      "at_s": 60.01,
+      "audit_bytes": 355640564,
+      "other_cpu_pct": 103.0,
+      "plugin_total_kib": 122960,
+      "vault_total_kib": 1569024,
+      "workload_cpu_pct": 706.3
+    },
+    {
+      "at_s": 65.01,
+      "audit_bytes": 387221804,
+      "other_cpu_pct": 81.6,
+      "plugin_total_kib": 122992,
+      "vault_total_kib": 1570416,
+      "workload_cpu_pct": 795.8
+    },
+    {
+      "at_s": 70.0,
+      "audit_bytes": 416589041,
+      "other_cpu_pct": 106.4,
+      "plugin_total_kib": 123824,
+      "vault_total_kib": 1570784,
+      "workload_cpu_pct": 768.5
+    },
+    {
+      "at_s": 75.0,
+      "audit_bytes": 446684711,
+      "other_cpu_pct": 94.9,
+      "plugin_total_kib": 125744,
+      "vault_total_kib": 1571152,
+      "workload_cpu_pct": 765.0
+    },
+    {
+      "at_s": 80.01,
+      "audit_bytes": 473962417,
+      "other_cpu_pct": 145.1,
+      "plugin_total_kib": 125744,
+      "vault_total_kib": 1571520,
+      "workload_cpu_pct": 712.0
+    },
+    {
+      "at_s": 85.0,
+      "audit_bytes": 503726198,
+      "other_cpu_pct": 47.7,
+      "plugin_total_kib": 125920,
+      "vault_total_kib": 1571904,
+      "workload_cpu_pct": 758.8
+    },
+    {
+      "at_s": 90.01,
+      "audit_bytes": 530023943,
+      "other_cpu_pct": 102.3,
+      "plugin_total_kib": 125952,
+      "vault_total_kib": 1573120,
+      "workload_cpu_pct": 763.0
+    },
+    {
+      "at_s": 95.01,
+      "audit_bytes": 559809428,
+      "other_cpu_pct": 90.4,
+      "plugin_total_kib": 125968,
+      "vault_total_kib": 1573392,
+      "workload_cpu_pct": 763.0
+    },
+    {
+      "at_s": 100.01,
+      "audit_bytes": 589132749,
+      "other_cpu_pct": 139.1,
+      "plugin_total_kib": 128080,
+      "vault_total_kib": 1573744,
+      "workload_cpu_pct": 753.0
+    },
+    {
+      "at_s": 105.0,
+      "audit_bytes": 618733861,
+      "other_cpu_pct": 175.9,
+      "plugin_total_kib": 129168,
+      "vault_total_kib": 1574064,
+      "workload_cpu_pct": 708.2
+    },
+    {
+      "at_s": 110.01,
+      "audit_bytes": 647167179,
+      "other_cpu_pct": 99.6,
+      "plugin_total_kib": 129536,
+      "vault_total_kib": 1574464,
+      "workload_cpu_pct": 762.9
+    },
+    {
+      "at_s": 115.01,
+      "audit_bytes": 677574069,
+      "other_cpu_pct": 146.5,
+      "plugin_total_kib": 129952,
+      "vault_total_kib": 1574816,
+      "workload_cpu_pct": 708.6
+    },
+    {
+      "at_s": 120.01,
+      "audit_bytes": 702900576,
+      "other_cpu_pct": 120.8,
+      "plugin_total_kib": 129968,
+      "vault_total_kib": 1575968,
+      "workload_cpu_pct": 762.0
+    },
+    {
+      "at_s": 125.01,
+      "audit_bytes": 732441640,
+      "other_cpu_pct": 49.5,
+      "plugin_total_kib": 130032,
+      "vault_total_kib": 1576224,
+      "workload_cpu_pct": 788.8
+    },
+    {
+      "at_s": 130.01,
+      "audit_bytes": 761683889,
+      "other_cpu_pct": 132.1,
+      "plugin_total_kib": 130032,
+      "vault_total_kib": 1576640,
+      "workload_cpu_pct": 771.9
+    },
+    {
+      "at_s": 135.01,
+      "audit_bytes": 791738272,
+      "other_cpu_pct": 45.4,
+      "plugin_total_kib": 130032,
+      "vault_total_kib": 1576928,
+      "workload_cpu_pct": 784.5
+    },
+    {
+      "at_s": 140.01,
+      "audit_bytes": 817855920,
+      "other_cpu_pct": 119.9,
+      "plugin_total_kib": 130064,
+      "vault_total_kib": 1577248,
+      "workload_cpu_pct": 679.3
+    },
+    {
+      "at_s": 145.01,
+      "audit_bytes": 847696439,
+      "other_cpu_pct": 37.9,
+      "plugin_total_kib": 130912,
+      "vault_total_kib": 1577552,
+      "workload_cpu_pct": 802.3
+    },
+    {
+      "at_s": 150.01,
+      "audit_bytes": 874906655,
+      "other_cpu_pct": 78.4,
+      "plugin_total_kib": 131584,
+      "vault_total_kib": 1578288,
+      "workload_cpu_pct": 783.4
+    },
+    {
+      "at_s": 155.01,
+      "audit_bytes": 904065485,
+      "other_cpu_pct": 135.7,
+      "plugin_total_kib": 131920,
+      "vault_total_kib": 1578512,
+      "workload_cpu_pct": 742.2
+    },
+    {
+      "at_s": 160.01,
+      "audit_bytes": 932585351,
+      "other_cpu_pct": 53.3,
+      "plugin_total_kib": 131920,
+      "vault_total_kib": 1578832,
+      "workload_cpu_pct": 764.0
+    },
+    {
+      "at_s": 165.01,
+      "audit_bytes": 963066042,
+      "other_cpu_pct": 51.9,
+      "plugin_total_kib": 132032,
+      "vault_total_kib": 1579248,
+      "workload_cpu_pct": 778.5
+    },
+    {
+      "at_s": 170.01,
+      "audit_bytes": 992138040,
+      "other_cpu_pct": 109.7,
+      "plugin_total_kib": 132368,
+      "vault_total_kib": 1579600,
+      "workload_cpu_pct": 698.7
+    },
+    {
+      "at_s": 175.01,
+      "audit_bytes": 1021834012,
+      "other_cpu_pct": 86.2,
+      "plugin_total_kib": 132640,
+      "vault_total_kib": 1579888,
+      "workload_cpu_pct": 764.9
+    },
+    {
+      "at_s": 180.01,
+      "audit_bytes": 1049338809,
+      "other_cpu_pct": 74.4,
+      "plugin_total_kib": 132672,
+      "vault_total_kib": 1580704,
+      "workload_cpu_pct": 764.7
+    },
+    {
+      "at_s": 185.01,
+      "audit_bytes": 1079559183,
+      "other_cpu_pct": 42.7,
+      "plugin_total_kib": 132880,
+      "vault_total_kib": 1581024,
+      "workload_cpu_pct": 796.5
+    },
+    {
+      "at_s": 190.01,
+      "audit_bytes": 1107421423,
+      "other_cpu_pct": 45.4,
+      "plugin_total_kib": 132880,
+      "vault_total_kib": 1581328,
+      "workload_cpu_pct": 777.5
+    },
+    {
+      "at_s": 195.01,
+      "audit_bytes": 1137799128,
+      "other_cpu_pct": 74.3,
+      "plugin_total_kib": 132880,
+      "vault_total_kib": 1581680,
+      "workload_cpu_pct": 761.0
+    },
+    {
+      "at_s": 200.01,
+      "audit_bytes": 1164208458,
+      "other_cpu_pct": 76.4,
+      "plugin_total_kib": 133744,
+      "vault_total_kib": 1582000,
+      "workload_cpu_pct": 717.4
+    },
+    {
+      "at_s": 205.0,
+      "audit_bytes": 1193400922,
+      "other_cpu_pct": 101.8,
+      "plugin_total_kib": 133744,
+      "vault_total_kib": 1582272,
+      "workload_cpu_pct": 775.4
+    },
+    {
+      "at_s": 210.01,
+      "audit_bytes": 1220094100,
+      "other_cpu_pct": 44.9,
+      "plugin_total_kib": 133744,
+      "vault_total_kib": 1583040,
+      "workload_cpu_pct": 790.1
+    },
+    {
+      "at_s": 215.01,
+      "audit_bytes": 1249634950,
+      "other_cpu_pct": 181.3,
+      "plugin_total_kib": 133744,
+      "vault_total_kib": 1583360,
+      "workload_cpu_pct": 688.4
+    },
+    {
+      "at_s": 220.01,
+      "audit_bytes": 1277228150,
+      "other_cpu_pct": 180.9,
+      "plugin_total_kib": 133872,
+      "vault_total_kib": 1583696,
+      "workload_cpu_pct": 693.8
+    },
+    {
+      "at_s": 225.01,
+      "audit_bytes": 1306306521,
+      "other_cpu_pct": 94.6,
+      "plugin_total_kib": 134096,
+      "vault_total_kib": 1584000,
+      "workload_cpu_pct": 671.2
+    },
+    {
+      "at_s": 230.0,
+      "audit_bytes": 1335431708,
+      "other_cpu_pct": 45.3,
+      "plugin_total_kib": 134608,
+      "vault_total_kib": 1584288,
+      "workload_cpu_pct": 800.5
+    },
+    {
+      "at_s": 235.01,
+      "audit_bytes": 1365959480,
+      "other_cpu_pct": 48.4,
+      "plugin_total_kib": 134672,
+      "vault_total_kib": 1584672,
+      "workload_cpu_pct": 804.7
+    },
+    {
+      "at_s": 240.01,
+      "audit_bytes": 1391758779,
+      "other_cpu_pct": 94.6,
+      "plugin_total_kib": 134880,
+      "vault_total_kib": 1585440,
+      "workload_cpu_pct": 790.0
+    },
+    {
+      "at_s": 245.01,
+      "audit_bytes": 1421754308,
+      "other_cpu_pct": 74.4,
+      "plugin_total_kib": 134912,
+      "vault_total_kib": 1585808,
+      "workload_cpu_pct": 773.7
+    },
+    {
+      "at_s": 250.01,
+      "audit_bytes": 1450529514,
+      "other_cpu_pct": 55.6,
+      "plugin_total_kib": 135120,
+      "vault_total_kib": 1586160,
+      "workload_cpu_pct": 761.2
+    },
+    {
+      "at_s": 255.01,
+      "audit_bytes": 1479703534,
+      "other_cpu_pct": 108.9,
+      "plugin_total_kib": 135248,
+      "vault_total_kib": 1586496,
+      "workload_cpu_pct": 726.5
+    },
+    {
+      "at_s": 260.0,
+      "audit_bytes": 1505963517,
+      "other_cpu_pct": 45.0,
+      "plugin_total_kib": 135392,
+      "vault_total_kib": 1586752,
+      "workload_cpu_pct": 742.7
+    },
+    {
+      "at_s": 265.01,
+      "audit_bytes": 1535496666,
+      "other_cpu_pct": 65.0,
+      "plugin_total_kib": 135488,
+      "vault_total_kib": 1587120,
+      "workload_cpu_pct": 788.8
+    },
+    {
+      "at_s": 270.01,
+      "audit_bytes": 1559059102,
+      "other_cpu_pct": 120.2,
+      "plugin_total_kib": 135504,
+      "vault_total_kib": 1588368,
+      "workload_cpu_pct": 734.9
+    },
+    {
+      "at_s": 275.01,
+      "audit_bytes": 1584890920,
+      "other_cpu_pct": 50.0,
+      "plugin_total_kib": 135600,
+      "vault_total_kib": 1588544,
+      "workload_cpu_pct": 757.3
+    },
+    {
+      "at_s": 280.01,
+      "audit_bytes": 1610196565,
+      "other_cpu_pct": 42.5,
+      "plugin_total_kib": 136672,
+      "vault_total_kib": 1588832,
+      "workload_cpu_pct": 735.0
+    },
+    {
+      "at_s": 285.01,
+      "audit_bytes": 1636899339,
+      "other_cpu_pct": 118.7,
+      "plugin_total_kib": 142896,
+      "vault_total_kib": 1589104,
+      "workload_cpu_pct": 737.1
+    },
+    {
+      "at_s": 290.01,
+      "audit_bytes": 1661588083,
+      "other_cpu_pct": 89.4,
+      "plugin_total_kib": 142912,
+      "vault_total_kib": 1589424,
+      "workload_cpu_pct": 755.5
+    },
+    {
+      "at_s": 295.01,
+      "audit_bytes": 1688384555,
+      "other_cpu_pct": 45.8,
+      "plugin_total_kib": 142912,
+      "vault_total_kib": 1589744,
+      "workload_cpu_pct": 779.4
+    },
+    {
+      "at_s": 300.01,
+      "audit_bytes": 1712172592,
+      "other_cpu_pct": 40.8,
+      "plugin_total_kib": 142912,
+      "vault_total_kib": 1591312,
+      "workload_cpu_pct": 772.9
+    },
+    {
+      "at_s": 305.01,
+      "audit_bytes": 1737885341,
+      "other_cpu_pct": 70.1,
+      "plugin_total_kib": 142912,
+      "vault_total_kib": 1591520,
+      "workload_cpu_pct": 679.5
+    },
+    {
+      "at_s": 310.01,
+      "audit_bytes": 1762563605,
+      "other_cpu_pct": 42.1,
+      "plugin_total_kib": 142912,
+      "vault_total_kib": 1591792,
+      "workload_cpu_pct": 792.0
+    },
+    {
+      "at_s": 315.01,
+      "audit_bytes": 1789027604,
+      "other_cpu_pct": 47.6,
+      "plugin_total_kib": 142912,
+      "vault_total_kib": 1592096,
+      "workload_cpu_pct": 786.4
+    },
+    {
+      "at_s": 320.01,
+      "audit_bytes": 1812422059,
+      "other_cpu_pct": 112.9,
+      "plugin_total_kib": 142912,
+      "vault_total_kib": 1592400,
+      "workload_cpu_pct": 722.3
+    },
+    {
+      "at_s": 325.01,
+      "audit_bytes": 1837655716,
+      "other_cpu_pct": 51.7,
+      "plugin_total_kib": 142960,
+      "vault_total_kib": 1592704,
+      "workload_cpu_pct": 768.9
+    },
+    {
+      "at_s": 330.0,
+      "audit_bytes": 1860739759,
+      "other_cpu_pct": 44.8,
+      "plugin_total_kib": 142992,
+      "vault_total_kib": 1594000,
+      "workload_cpu_pct": 729.7
+    },
+    {
+      "at_s": 335.0,
+      "audit_bytes": 1886263669,
+      "other_cpu_pct": 114.3,
+      "plugin_total_kib": 142992,
+      "vault_total_kib": 1594144,
+      "workload_cpu_pct": 720.5
+    },
+    {
+      "at_s": 340.0,
+      "audit_bytes": 1910274049,
+      "other_cpu_pct": 86.7,
+      "plugin_total_kib": 142992,
+      "vault_total_kib": 1594416,
+      "workload_cpu_pct": 739.1
+    },
+    {
+      "at_s": 345.01,
+      "audit_bytes": 1937249855,
+      "other_cpu_pct": 78.0,
+      "plugin_total_kib": 143040,
+      "vault_total_kib": 1594736,
+      "workload_cpu_pct": 766.1
+    },
+    {
+      "at_s": 350.01,
+      "audit_bytes": 1962629239,
+      "other_cpu_pct": 40.9,
+      "plugin_total_kib": 143056,
+      "vault_total_kib": 1595040,
+      "workload_cpu_pct": 793.1
+    },
+    {
+      "at_s": 355.01,
+      "audit_bytes": 1988649952,
+      "other_cpu_pct": 105.1,
+      "plugin_total_kib": 143120,
+      "vault_total_kib": 1595344,
+      "workload_cpu_pct": 751.8
+    },
+    {
+      "at_s": 360.01,
+      "audit_bytes": 2012028282,
+      "other_cpu_pct": 42.4,
+      "plugin_total_kib": 143120,
+      "vault_total_kib": 1596512,
+      "workload_cpu_pct": 745.1
+    },
+    {
+      "at_s": 365.01,
+      "audit_bytes": 2038568753,
+      "other_cpu_pct": 44.0,
+      "plugin_total_kib": 143120,
+      "vault_total_kib": 1596768,
+      "workload_cpu_pct": 775.4
+    },
+    {
+      "at_s": 370.01,
+      "audit_bytes": 2063342219,
+      "other_cpu_pct": 129.4,
+      "plugin_total_kib": 143312,
+      "vault_total_kib": 1597024,
+      "workload_cpu_pct": 742.6
+    },
+    {
+      "at_s": 375.01,
+      "audit_bytes": 2088931140,
+      "other_cpu_pct": 46.9,
+      "plugin_total_kib": 143328,
+      "vault_total_kib": 1597360,
+      "workload_cpu_pct": 776.4
+    },
+    {
+      "at_s": 380.0,
+      "audit_bytes": 2112344467,
+      "other_cpu_pct": 46.6,
+      "plugin_total_kib": 143328,
+      "vault_total_kib": 1597680,
+      "workload_cpu_pct": 724.8
+    },
+    {
+      "at_s": 385.01,
+      "audit_bytes": 2137715520,
+      "other_cpu_pct": 105.8,
+      "plugin_total_kib": 143344,
+      "vault_total_kib": 1597968,
+      "workload_cpu_pct": 721.7
+    },
+    {
+      "at_s": 390.01,
+      "audit_bytes": 2160447061,
+      "other_cpu_pct": 61.5,
+      "plugin_total_kib": 143344,
+      "vault_total_kib": 1599104,
+      "workload_cpu_pct": 749.7
+    },
+    {
+      "at_s": 395.0,
+      "audit_bytes": 2186121239,
+      "other_cpu_pct": 52.0,
+      "plugin_total_kib": 143344,
+      "vault_total_kib": 1599200,
+      "workload_cpu_pct": 776.5
+    },
+    {
+      "at_s": 400.01,
+      "audit_bytes": 2210986648,
+      "other_cpu_pct": 74.3,
+      "plugin_total_kib": 143360,
+      "vault_total_kib": 1599504,
+      "workload_cpu_pct": 781.2
+    },
+    {
+      "at_s": 405.01,
+      "audit_bytes": 2236489549,
+      "other_cpu_pct": 113.7,
+      "plugin_total_kib": 143376,
+      "vault_total_kib": 1599792,
+      "workload_cpu_pct": 738.3
+    },
+    {
+      "at_s": 410.01,
+      "audit_bytes": 2261363960,
+      "other_cpu_pct": 213.2,
+      "plugin_total_kib": 143376,
+      "vault_total_kib": 1600096,
+      "workload_cpu_pct": 619.8
+    },
+    {
+      "at_s": 415.0,
+      "audit_bytes": 2287971938,
+      "other_cpu_pct": 42.0,
+      "plugin_total_kib": 143424,
+      "vault_total_kib": 1600400,
+      "workload_cpu_pct": 746.4
+    },
+    {
+      "at_s": 420.0,
+      "audit_bytes": 2310673312,
+      "other_cpu_pct": 109.6,
+      "plugin_total_kib": 143456,
+      "vault_total_kib": 1601696,
+      "workload_cpu_pct": 752.6
+    },
+    {
+      "at_s": 425.01,
+      "audit_bytes": 2336257197,
+      "other_cpu_pct": 67.9,
+      "plugin_total_kib": 143552,
+      "vault_total_kib": 1601840,
+      "workload_cpu_pct": 777.7
+    },
+    {
+      "at_s": 430.01,
+      "audit_bytes": 2361169081,
+      "other_cpu_pct": 43.8,
+      "plugin_total_kib": 143552,
+      "vault_total_kib": 1602176,
+      "workload_cpu_pct": 779.6
+    },
+    {
+      "at_s": 435.0,
+      "audit_bytes": 2387255500,
+      "other_cpu_pct": 136.1,
+      "plugin_total_kib": 143552,
+      "vault_total_kib": 1602464,
+      "workload_cpu_pct": 710.3
+    },
+    {
+      "at_s": 440.01,
+      "audit_bytes": 2409508352,
+      "other_cpu_pct": 43.3,
+      "plugin_total_kib": 143552,
+      "vault_total_kib": 1602752,
+      "workload_cpu_pct": 717.4
+    },
+    {
+      "at_s": 445.01,
+      "audit_bytes": 2435099620,
+      "other_cpu_pct": 102.1,
+      "plugin_total_kib": 143552,
+      "vault_total_kib": 1603056,
+      "workload_cpu_pct": 738.9
+    },
+    {
+      "at_s": 450.01,
+      "audit_bytes": 2458443569,
+      "other_cpu_pct": 48.6,
+      "plugin_total_kib": 143664,
+      "vault_total_kib": 1603904,
+      "workload_cpu_pct": 784.4
+    },
+    {
+      "at_s": 455.01,
+      "audit_bytes": 2483480371,
+      "other_cpu_pct": 113.0,
+      "plugin_total_kib": 143664,
+      "vault_total_kib": 1604240,
+      "workload_cpu_pct": 756.0
+    },
+    {
+      "at_s": 460.0,
+      "audit_bytes": 2507776406,
+      "other_cpu_pct": 46.3,
+      "plugin_total_kib": 145440,
+      "vault_total_kib": 1604528,
+      "workload_cpu_pct": 774.0
+    },
+    {
+      "at_s": 465.01,
+      "audit_bytes": 2533923331,
+      "other_cpu_pct": 58.8,
+      "plugin_total_kib": 145472,
+      "vault_total_kib": 1604832,
+      "workload_cpu_pct": 747.0
+    },
+    {
+      "at_s": 470.0,
+      "audit_bytes": 2558016582,
+      "other_cpu_pct": 135.6,
+      "plugin_total_kib": 145472,
+      "vault_total_kib": 1605120,
+      "workload_cpu_pct": 704.8
+    },
+    {
+      "at_s": 475.01,
+      "audit_bytes": 2583987788,
+      "other_cpu_pct": 46.4,
+      "plugin_total_kib": 145504,
+      "vault_total_kib": 1605392,
+      "workload_cpu_pct": 789.5
+    },
+    {
+      "at_s": 480.01,
+      "audit_bytes": 2607264844,
+      "other_cpu_pct": 70.6,
+      "plugin_total_kib": 145504,
+      "vault_total_kib": 1606528,
+      "workload_cpu_pct": 771.9
+    },
+    {
+      "at_s": 485.01,
+      "audit_bytes": 2632873754,
+      "other_cpu_pct": 125.0,
+      "plugin_total_kib": 145568,
+      "vault_total_kib": 1606672,
+      "workload_cpu_pct": 732.7
+    },
+    {
+      "at_s": 490.01,
+      "audit_bytes": 2657186648,
+      "other_cpu_pct": 51.7,
+      "plugin_total_kib": 145568,
+      "vault_total_kib": 1606976,
+      "workload_cpu_pct": 768.9
+    },
+    {
+      "at_s": 495.0,
+      "audit_bytes": 2683468288,
+      "other_cpu_pct": 47.5,
+      "plugin_total_kib": 145568,
+      "vault_total_kib": 1607296,
+      "workload_cpu_pct": 762.4
+    },
+    {
+      "at_s": 500.01,
+      "audit_bytes": 2703215745,
+      "other_cpu_pct": 73.5,
+      "plugin_total_kib": 145584,
+      "vault_total_kib": 1608304,
+      "workload_cpu_pct": 716.9
+    },
+    {
+      "at_s": 505.01,
+      "audit_bytes": 2728425396,
+      "other_cpu_pct": 108.4,
+      "plugin_total_kib": 145664,
+      "vault_total_kib": 1608496,
+      "workload_cpu_pct": 767.2
+    },
+    {
+      "at_s": 510.01,
+      "audit_bytes": 2749029754,
+      "other_cpu_pct": 49.1,
+      "plugin_total_kib": 145664,
+      "vault_total_kib": 1609776,
+      "workload_cpu_pct": 770.8
+    },
+    {
+      "at_s": 515.01,
+      "audit_bytes": 2772552895,
+      "other_cpu_pct": 60.8,
+      "plugin_total_kib": 152512,
+      "vault_total_kib": 1609792,
+      "workload_cpu_pct": 765.1
+    },
+    {
+      "at_s": 520.01,
+      "audit_bytes": 2794384909,
+      "other_cpu_pct": 112.9,
+      "plugin_total_kib": 152512,
+      "vault_total_kib": 1610096,
+      "workload_cpu_pct": 734.4
+    },
+    {
+      "at_s": 525.01,
+      "audit_bytes": 2817942134,
+      "other_cpu_pct": 46.2,
+      "plugin_total_kib": 152512,
+      "vault_total_kib": 1610400,
+      "workload_cpu_pct": 774.7
+    },
+    {
+      "at_s": 530.01,
+      "audit_bytes": 2840409711,
+      "other_cpu_pct": 62.1,
+      "plugin_total_kib": 152512,
+      "vault_total_kib": 1610640,
+      "workload_cpu_pct": 776.6
+    },
+    {
+      "at_s": 535.01,
+      "audit_bytes": 2863989381,
+      "other_cpu_pct": 102.9,
+      "plugin_total_kib": 152512,
+      "vault_total_kib": 1610944,
+      "workload_cpu_pct": 759.1
+    },
+    {
+      "at_s": 540.01,
+      "audit_bytes": 2884794302,
+      "other_cpu_pct": 53.2,
+      "plugin_total_kib": 152512,
+      "vault_total_kib": 1612096,
+      "workload_cpu_pct": 765.5
+    },
+    {
+      "at_s": 545.0,
+      "audit_bytes": 2908355885,
+      "other_cpu_pct": 55.2,
+      "plugin_total_kib": 152512,
+      "vault_total_kib": 1612128,
+      "workload_cpu_pct": 759.6
+    },
+    {
+      "at_s": 550.01,
+      "audit_bytes": 2930689188,
+      "other_cpu_pct": 114.2,
+      "plugin_total_kib": 152512,
+      "vault_total_kib": 1612432,
+      "workload_cpu_pct": 743.3
+    },
+    {
+      "at_s": 555.01,
+      "audit_bytes": 2953948336,
+      "other_cpu_pct": 65.9,
+      "plugin_total_kib": 152512,
+      "vault_total_kib": 1612704,
+      "workload_cpu_pct": 751.3
+    },
+    {
+      "at_s": 560.01,
+      "audit_bytes": 2974839802,
+      "other_cpu_pct": 48.4,
+      "plugin_total_kib": 152512,
+      "vault_total_kib": 1613008,
+      "workload_cpu_pct": 726.6
+    },
+    {
+      "at_s": 565.01,
+      "audit_bytes": 2997377884,
+      "other_cpu_pct": 55.4,
+      "plugin_total_kib": 152512,
+      "vault_total_kib": 1613296,
+      "workload_cpu_pct": 779.0
+    },
+    {
+      "at_s": 570.01,
+      "audit_bytes": 3017537674,
+      "other_cpu_pct": 96.4,
+      "plugin_total_kib": 152592,
+      "vault_total_kib": 1615296,
+      "workload_cpu_pct": 740.3
+    },
+    {
+      "at_s": 575.01,
+      "audit_bytes": 3040594179,
+      "other_cpu_pct": 59.9,
+      "plugin_total_kib": 152592,
+      "vault_total_kib": 1615296,
+      "workload_cpu_pct": 759.5
+    },
+    {
+      "at_s": 580.01,
+      "audit_bytes": 3062442126,
+      "other_cpu_pct": 52.7,
+      "plugin_total_kib": 152592,
+      "vault_total_kib": 1615536,
+      "workload_cpu_pct": 771.5
+    },
+    {
+      "at_s": 585.01,
+      "audit_bytes": 3085859059,
+      "other_cpu_pct": 129.3,
+      "plugin_total_kib": 152592,
+      "vault_total_kib": 1615840,
+      "workload_cpu_pct": 748.8
+    },
+    {
+      "at_s": 590.01,
+      "audit_bytes": 3107322255,
+      "other_cpu_pct": 70.5,
+      "plugin_total_kib": 152592,
+      "vault_total_kib": 1616160,
+      "workload_cpu_pct": 756.8
+    },
+    {
+      "at_s": 595.01,
+      "audit_bytes": 3131183362,
+      "other_cpu_pct": 53.7,
+      "plugin_total_kib": 152608,
+      "vault_total_kib": 1616480,
+      "workload_cpu_pct": 731.3
+    },
+    {
+      "at_s": 600.01,
+      "audit_bytes": 3151557484,
+      "other_cpu_pct": 109.6,
+      "plugin_total_kib": 152608,
+      "vault_total_kib": 1617984,
+      "workload_cpu_pct": 727.6
+    },
+    {
+      "at_s": 605.01,
+      "audit_bytes": 3174139740,
+      "other_cpu_pct": 81.3,
+      "plugin_total_kib": 152608,
+      "vault_total_kib": 1618000,
+      "workload_cpu_pct": 740.1
+    },
+    {
+      "at_s": 610.01,
+      "audit_bytes": 3196431646,
+      "other_cpu_pct": 89.5,
+      "plugin_total_kib": 152608,
+      "vault_total_kib": 1618288,
+      "workload_cpu_pct": 755.0
+    },
+    {
+      "at_s": 615.01,
+      "audit_bytes": 3220031345,
+      "other_cpu_pct": 46.0,
+      "plugin_total_kib": 152608,
+      "vault_total_kib": 1618640,
+      "workload_cpu_pct": 768.2
+    },
+    {
+      "at_s": 620.01,
+      "audit_bytes": 3239932318,
+      "other_cpu_pct": 67.5,
+      "plugin_total_kib": 152608,
+      "vault_total_kib": 1618928,
+      "workload_cpu_pct": 692.3
+    },
+    {
+      "at_s": 625.01,
+      "audit_bytes": 3262077298,
+      "other_cpu_pct": 47.2,
+      "plugin_total_kib": 152640,
+      "vault_total_kib": 1619248,
+      "workload_cpu_pct": 753.5
+    },
+    {
+      "at_s": 630.01,
+      "audit_bytes": 3282488287,
+      "other_cpu_pct": 69.7,
+      "plugin_total_kib": 154864,
+      "vault_total_kib": 1620368,
+      "workload_cpu_pct": 767.7
+    },
+    {
+      "at_s": 635.0,
+      "audit_bytes": 3305278719,
+      "other_cpu_pct": 118.7,
+      "plugin_total_kib": 154864,
+      "vault_total_kib": 1620400,
+      "workload_cpu_pct": 724.3
+    },
+    {
+      "at_s": 640.0,
+      "audit_bytes": 3327156891,
+      "other_cpu_pct": 54.9,
+      "plugin_total_kib": 154880,
+      "vault_total_kib": 1620688,
+      "workload_cpu_pct": 767.2
+    },
+    {
+      "at_s": 645.01,
+      "audit_bytes": 3350693959,
+      "other_cpu_pct": 39.5,
+      "plugin_total_kib": 154880,
+      "vault_total_kib": 1620976,
+      "workload_cpu_pct": 764.8
+    },
+    {
+      "at_s": 650.01,
+      "audit_bytes": 3372915954,
+      "other_cpu_pct": 123.6,
+      "plugin_total_kib": 154880,
+      "vault_total_kib": 1621312,
+      "workload_cpu_pct": 718.0
+    },
+    {
+      "at_s": 655.01,
+      "audit_bytes": 3395857194,
+      "other_cpu_pct": 54.1,
+      "plugin_total_kib": 154896,
+      "vault_total_kib": 1621616,
+      "workload_cpu_pct": 715.5
+    },
+    {
+      "at_s": 660.01,
+      "audit_bytes": 3416522065,
+      "other_cpu_pct": 57.1,
+      "plugin_total_kib": 154896,
+      "vault_total_kib": 1622752,
+      "workload_cpu_pct": 757.3
+    },
+    {
+      "at_s": 665.01,
+      "audit_bytes": 3439969373,
+      "other_cpu_pct": 43.4,
+      "plugin_total_kib": 154912,
+      "vault_total_kib": 1622768,
+      "workload_cpu_pct": 770.0
+    },
+    {
+      "at_s": 670.01,
+      "audit_bytes": 3461424841,
+      "other_cpu_pct": 103.7,
+      "plugin_total_kib": 154912,
+      "vault_total_kib": 1623056,
+      "workload_cpu_pct": 730.0
+    },
+    {
+      "at_s": 675.01,
+      "audit_bytes": 3484820636,
+      "other_cpu_pct": 48.0,
+      "plugin_total_kib": 155408,
+      "vault_total_kib": 1623360,
+      "workload_cpu_pct": 764.5
+    },
+    {
+      "at_s": 680.01,
+      "audit_bytes": 3505378163,
+      "other_cpu_pct": 43.2,
+      "plugin_total_kib": 155408,
+      "vault_total_kib": 1623648,
+      "workload_cpu_pct": 692.7
+    },
+    {
+      "at_s": 685.01,
+      "audit_bytes": 3527393952,
+      "other_cpu_pct": 126.1,
+      "plugin_total_kib": 155408,
+      "vault_total_kib": 1623936,
+      "workload_cpu_pct": 743.0
+    },
+    {
+      "at_s": 690.01,
+      "audit_bytes": 3547710616,
+      "other_cpu_pct": 49.8,
+      "plugin_total_kib": 155408,
+      "vault_total_kib": 1625680,
+      "workload_cpu_pct": 767.2
+    },
+    {
+      "at_s": 695.01,
+      "audit_bytes": 3570591812,
+      "other_cpu_pct": 40.2,
+      "plugin_total_kib": 155408,
+      "vault_total_kib": 1625680,
+      "workload_cpu_pct": 761.5
+    },
+    {
+      "at_s": 700.01,
+      "audit_bytes": 3592401756,
+      "other_cpu_pct": 138.3,
+      "plugin_total_kib": 155408,
+      "vault_total_kib": 1625920,
+      "workload_cpu_pct": 722.4
+    },
+    {
+      "at_s": 705.0,
+      "audit_bytes": 3615276763,
+      "other_cpu_pct": 40.8,
+      "plugin_total_kib": 155616,
+      "vault_total_kib": 1626224,
+      "workload_cpu_pct": 741.3
+    },
+    {
+      "at_s": 710.0,
+      "audit_bytes": 3637230531,
+      "other_cpu_pct": 57.3,
+      "plugin_total_kib": 155648,
+      "vault_total_kib": 1626512,
+      "workload_cpu_pct": 712.8
+    },
+    {
+      "at_s": 715.0,
+      "audit_bytes": 3660611250,
+      "other_cpu_pct": 51.1,
+      "plugin_total_kib": 159424,
+      "vault_total_kib": 1626800,
+      "workload_cpu_pct": 770.1
+    },
+    {
+      "at_s": 720.01,
+      "audit_bytes": 3679196255,
+      "other_cpu_pct": 149.8,
+      "plugin_total_kib": 159424,
+      "vault_total_kib": 1627904,
+      "workload_cpu_pct": 714.4
+    },
+    {
+      "at_s": 725.01,
+      "audit_bytes": 3702326067,
+      "other_cpu_pct": 69.4,
+      "plugin_total_kib": 159424,
+      "vault_total_kib": 1627920,
+      "workload_cpu_pct": 757.3
+    },
+    {
+      "at_s": 730.0,
+      "audit_bytes": 3724051816,
+      "other_cpu_pct": 44.4,
+      "plugin_total_kib": 159424,
+      "vault_total_kib": 1628208,
+      "workload_cpu_pct": 762.6
+    },
+    {
+      "at_s": 735.01,
+      "audit_bytes": 3746892465,
+      "other_cpu_pct": 121.8,
+      "plugin_total_kib": 159424,
+      "vault_total_kib": 1628512,
+      "workload_cpu_pct": 715.6
+    },
+    {
+      "at_s": 740.01,
+      "audit_bytes": 3766804228,
+      "other_cpu_pct": 31.3,
+      "plugin_total_kib": 159424,
+      "vault_total_kib": 1628800,
+      "workload_cpu_pct": 701.1
+    },
+    {
+      "at_s": 745.0,
+      "audit_bytes": 3788453808,
+      "other_cpu_pct": 56.4,
+      "plugin_total_kib": 159440,
+      "vault_total_kib": 1629056,
+      "workload_cpu_pct": 766.3
+    },
+    {
+      "at_s": 750.01,
+      "audit_bytes": 3806808937,
+      "other_cpu_pct": 116.6,
+      "plugin_total_kib": 159440,
+      "vault_total_kib": 1630544,
+      "workload_cpu_pct": 725.0
+    },
+    {
+      "at_s": 755.01,
+      "audit_bytes": 3827205003,
+      "other_cpu_pct": 139.0,
+      "plugin_total_kib": 159440,
+      "vault_total_kib": 1630544,
+      "workload_cpu_pct": 702.0
+    },
+    {
+      "at_s": 760.01,
+      "audit_bytes": 3846983108,
+      "other_cpu_pct": 42.5,
+      "plugin_total_kib": 159440,
+      "vault_total_kib": 1630784,
+      "workload_cpu_pct": 750.6
+    },
+    {
+      "at_s": 765.01,
+      "audit_bytes": 3868377942,
+      "other_cpu_pct": 109.5,
+      "plugin_total_kib": 159472,
+      "vault_total_kib": 1631072,
+      "workload_cpu_pct": 715.3
+    },
+    {
+      "at_s": 770.01,
+      "audit_bytes": 3887586010,
+      "other_cpu_pct": 78.7,
+      "plugin_total_kib": 159472,
+      "vault_total_kib": 1631312,
+      "workload_cpu_pct": 741.7
+    },
+    {
+      "at_s": 775.0,
+      "audit_bytes": 3908861296,
+      "other_cpu_pct": 51.5,
+      "plugin_total_kib": 159472,
+      "vault_total_kib": 1631632,
+      "workload_cpu_pct": 751.0
+    },
+    {
+      "at_s": 780.01,
+      "audit_bytes": 3927309607,
+      "other_cpu_pct": 36.9,
+      "plugin_total_kib": 159472,
+      "vault_total_kib": 1632976,
+      "workload_cpu_pct": 764.1
+    },
+    {
+      "at_s": 785.01,
+      "audit_bytes": 3948015284,
+      "other_cpu_pct": 110.2,
+      "plugin_total_kib": 159472,
+      "vault_total_kib": 1632992,
+      "workload_cpu_pct": 716.8
+    },
+    {
+      "at_s": 790.01,
+      "audit_bytes": 3967551698,
+      "other_cpu_pct": 32.2,
+      "plugin_total_kib": 159472,
+      "vault_total_kib": 1633184,
+      "workload_cpu_pct": 722.6
+    },
+    {
+      "at_s": 795.01,
+      "audit_bytes": 3988952789,
+      "other_cpu_pct": 103.5,
+      "plugin_total_kib": 159504,
+      "vault_total_kib": 1633488,
+      "workload_cpu_pct": 747.3
+    },
+    {
+      "at_s": 800.01,
+      "audit_bytes": 4006658105,
+      "other_cpu_pct": 117.9,
+      "plugin_total_kib": 159504,
+      "vault_total_kib": 1633728,
+      "workload_cpu_pct": 672.0
+    },
+    {
+      "at_s": 805.01,
+      "audit_bytes": 4025725417,
+      "other_cpu_pct": 41.8,
+      "plugin_total_kib": 159504,
+      "vault_total_kib": 1634032,
+      "workload_cpu_pct": 747.3
+    },
+    {
+      "at_s": 810.01,
+      "audit_bytes": 4044344378,
+      "other_cpu_pct": 34.4,
+      "plugin_total_kib": 159504,
+      "vault_total_kib": 1635680,
+      "workload_cpu_pct": 748.7
+    },
+    {
+      "at_s": 815.01,
+      "audit_bytes": 4065223995,
+      "other_cpu_pct": 130.8,
+      "plugin_total_kib": 159504,
+      "vault_total_kib": 1635680,
+      "workload_cpu_pct": 710.0
+    },
+    {
+      "at_s": 820.01,
+      "audit_bytes": 4084375834,
+      "other_cpu_pct": 31.2,
+      "plugin_total_kib": 159504,
+      "vault_total_kib": 1635872,
+      "workload_cpu_pct": 744.9
+    },
+    {
+      "at_s": 825.01,
+      "audit_bytes": 4105529342,
+      "other_cpu_pct": 48.4,
+      "plugin_total_kib": 159504,
+      "vault_total_kib": 1636128,
+      "workload_cpu_pct": 767.1
+    },
+    {
+      "at_s": 830.01,
+      "audit_bytes": 4125216135,
+      "other_cpu_pct": 38.6,
+      "plugin_total_kib": 159504,
+      "vault_total_kib": 1636432,
+      "workload_cpu_pct": 756.3
+    },
+    {
+      "at_s": 835.01,
+      "audit_bytes": 4145896538,
+      "other_cpu_pct": 70.0,
+      "plugin_total_kib": 159504,
+      "vault_total_kib": 1636768,
+      "workload_cpu_pct": 749.2
+    },
+    {
+      "at_s": 840.01,
+      "audit_bytes": 4164155623,
+      "other_cpu_pct": 50.8,
+      "plugin_total_kib": 163472,
+      "vault_total_kib": 1638112,
+      "workload_cpu_pct": 735.5
+    },
+    {
+      "at_s": 845.01,
+      "audit_bytes": 4185260380,
+      "other_cpu_pct": 41.0,
+      "plugin_total_kib": 163488,
+      "vault_total_kib": 1638160,
+      "workload_cpu_pct": 714.8
+    },
+    {
+      "at_s": 850.01,
+      "audit_bytes": 4204701555,
+      "other_cpu_pct": 97.9,
+      "plugin_total_kib": 163488,
+      "vault_total_kib": 1638352,
+      "workload_cpu_pct": 742.9
+    },
+    {
+      "at_s": 855.0,
+      "audit_bytes": 4225052028,
+      "other_cpu_pct": 212.0,
+      "plugin_total_kib": 163504,
+      "vault_total_kib": 1638624,
+      "workload_cpu_pct": 693.9
+    },
+    {
+      "at_s": 860.0,
+      "audit_bytes": 4242528026,
+      "other_cpu_pct": 123.7,
+      "plugin_total_kib": 163520,
+      "vault_total_kib": 1638928,
+      "workload_cpu_pct": 676.6
+    },
+    {
+      "at_s": 865.0,
+      "audit_bytes": 4261842110,
+      "other_cpu_pct": 106.5,
+      "plugin_total_kib": 163520,
+      "vault_total_kib": 1639216,
+      "workload_cpu_pct": 683.4
+    },
+    {
+      "at_s": 870.01,
+      "audit_bytes": 4279493116,
+      "other_cpu_pct": 62.0,
+      "plugin_total_kib": 163520,
+      "vault_total_kib": 1640880,
+      "workload_cpu_pct": 734.8
+    },
+    {
+      "at_s": 875.0,
+      "audit_bytes": 4300060817,
+      "other_cpu_pct": 41.3,
+      "plugin_total_kib": 163520,
+      "vault_total_kib": 1640912,
+      "workload_cpu_pct": 752.7
+    },
+    {
+      "at_s": 880.01,
+      "audit_bytes": 4319540455,
+      "other_cpu_pct": 55.1,
+      "plugin_total_kib": 163520,
+      "vault_total_kib": 1641120,
+      "workload_cpu_pct": 761.1
+    },
+    {
+      "at_s": 885.0,
+      "audit_bytes": 4340124674,
+      "other_cpu_pct": 99.6,
+      "plugin_total_kib": 163520,
+      "vault_total_kib": 1641424,
+      "workload_cpu_pct": 739.7
+    },
+    {
+      "at_s": 890.01,
+      "audit_bytes": 4359654401,
+      "other_cpu_pct": 43.4,
+      "plugin_total_kib": 163520,
+      "vault_total_kib": 1641728,
+      "workload_cpu_pct": 750.7
+    },
+    {
+      "at_s": 895.01,
+      "audit_bytes": 4380670384,
+      "other_cpu_pct": 35.0,
+      "plugin_total_kib": 163520,
+      "vault_total_kib": 1642032,
+      "workload_cpu_pct": 747.1
+    },
+    {
+      "at_s": 900.01,
+      "audit_bytes": 4398983092,
+      "other_cpu_pct": 117.0,
+      "plugin_total_kib": 163520,
+      "vault_total_kib": 1643392,
+      "workload_cpu_pct": 708.3
+    },
+    {
+      "at_s": 905.01,
+      "audit_bytes": 4419304039,
+      "other_cpu_pct": 36.8,
+      "plugin_total_kib": 163520,
+      "vault_total_kib": 1643408,
+      "workload_cpu_pct": 754.3
+    },
+    {
+      "at_s": 910.01,
+      "audit_bytes": 4438706312,
+      "other_cpu_pct": 43.4,
+      "plugin_total_kib": 163520,
+      "vault_total_kib": 1643568,
+      "workload_cpu_pct": 755.9
+    },
+    {
+      "at_s": 915.01,
+      "audit_bytes": 4459583296,
+      "other_cpu_pct": 149.5,
+      "plugin_total_kib": 163520,
+      "vault_total_kib": 1643856,
+      "workload_cpu_pct": 703.7
+    },
+    {
+      "at_s": 920.0,
+      "audit_bytes": 4476940932,
+      "other_cpu_pct": 80.2,
+      "plugin_total_kib": 163520,
+      "vault_total_kib": 1644144,
+      "workload_cpu_pct": 696.3
+    },
+    {
+      "at_s": 925.01,
+      "audit_bytes": 4495977054,
+      "other_cpu_pct": 46.2,
+      "plugin_total_kib": 163520,
+      "vault_total_kib": 1644432,
+      "workload_cpu_pct": 698.2
+    },
+    {
+      "at_s": 930.0,
+      "audit_bytes": 4514114184,
+      "other_cpu_pct": 33.3,
+      "plugin_total_kib": 163520,
+      "vault_total_kib": 1646368,
+      "workload_cpu_pct": 762.7
+    },
+    {
+      "at_s": 935.01,
+      "audit_bytes": 4534112027,
+      "other_cpu_pct": 139.6,
+      "plugin_total_kib": 163520,
+      "vault_total_kib": 1646368,
+      "workload_cpu_pct": 701.8
+    },
+    {
+      "at_s": 940.0,
+      "audit_bytes": 4553446802,
+      "other_cpu_pct": 52.9,
+      "plugin_total_kib": 163520,
+      "vault_total_kib": 1646464,
+      "workload_cpu_pct": 741.5
+    },
+    {
+      "at_s": 945.01,
+      "audit_bytes": 4574331216,
+      "other_cpu_pct": 34.0,
+      "plugin_total_kib": 163552,
+      "vault_total_kib": 1646768,
+      "workload_cpu_pct": 730.6
+    },
+    {
+      "at_s": 950.0,
+      "audit_bytes": 4593547190,
+      "other_cpu_pct": 113.7,
+      "plugin_total_kib": 163552,
+      "vault_total_kib": 1647072,
+      "workload_cpu_pct": 694.7
+    },
+    {
+      "at_s": 955.01,
+      "audit_bytes": 4614025325,
+      "other_cpu_pct": 45.2,
+      "plugin_total_kib": 163552,
+      "vault_total_kib": 1647312,
+      "workload_cpu_pct": 754.9
+    },
+    {
+      "at_s": 960.01,
+      "audit_bytes": 4632337676,
+      "other_cpu_pct": 59.9,
+      "plugin_total_kib": 163552,
+      "vault_total_kib": 1648720,
+      "workload_cpu_pct": 748.4
+    },
+    {
+      "at_s": 965.0,
+      "audit_bytes": 4653162684,
+      "other_cpu_pct": 109.7,
+      "plugin_total_kib": 164944,
+      "vault_total_kib": 1648720,
+      "workload_cpu_pct": 717.9
+    },
+    {
+      "at_s": 970.01,
+      "audit_bytes": 4672164050,
+      "other_cpu_pct": 95.0,
+      "plugin_total_kib": 164944,
+      "vault_total_kib": 1648880,
+      "workload_cpu_pct": 706.2
+    },
+    {
+      "at_s": 975.01,
+      "audit_bytes": 4693094209,
+      "other_cpu_pct": 37.9,
+      "plugin_total_kib": 164960,
+      "vault_total_kib": 1649168,
+      "workload_cpu_pct": 748.0
+    },
+    {
+      "at_s": 980.0,
+      "audit_bytes": 4710835503,
+      "other_cpu_pct": 28.7,
+      "plugin_total_kib": 165104,
+      "vault_total_kib": 1649456,
+      "workload_cpu_pct": 652.7
+    },
+    {
+      "at_s": 985.01,
+      "audit_bytes": 4729163694,
+      "other_cpu_pct": 44.6,
+      "plugin_total_kib": 165104,
+      "vault_total_kib": 1649696,
+      "workload_cpu_pct": 692.3
+    },
+    {
+      "at_s": 990.0,
+      "audit_bytes": 4745602275,
+      "other_cpu_pct": 41.1,
+      "plugin_total_kib": 165104,
+      "vault_total_kib": 1651248,
+      "workload_cpu_pct": 760.6
+    },
+    {
+      "at_s": 995.01,
+      "audit_bytes": 4764714903,
+      "other_cpu_pct": 42.1,
+      "plugin_total_kib": 165104,
+      "vault_total_kib": 1651248,
+      "workload_cpu_pct": 750.2
+    },
+    {
+      "at_s": 1000.01,
+      "audit_bytes": 4782610164,
+      "other_cpu_pct": 112.3,
+      "plugin_total_kib": 165104,
+      "vault_total_kib": 1651312,
+      "workload_cpu_pct": 711.7
+    },
+    {
+      "at_s": 1005.01,
+      "audit_bytes": 4801616784,
+      "other_cpu_pct": 37.6,
+      "plugin_total_kib": 165104,
+      "vault_total_kib": 1651600,
+      "workload_cpu_pct": 648.8
+    },
+    {
+      "at_s": 1010.0,
+      "audit_bytes": 4819530651,
+      "other_cpu_pct": 65.3,
+      "plugin_total_kib": 165104,
+      "vault_total_kib": 1651840,
+      "workload_cpu_pct": 747.4
+    },
+    {
+      "at_s": 1015.01,
+      "audit_bytes": 4838973387,
+      "other_cpu_pct": 126.3,
+      "plugin_total_kib": 165104,
+      "vault_total_kib": 1652128,
+      "workload_cpu_pct": 732.9
+    },
+    {
+      "at_s": 1020.0,
+      "audit_bytes": 4854689468,
+      "other_cpu_pct": 157.7,
+      "plugin_total_kib": 165104,
+      "vault_total_kib": 1654208,
+      "workload_cpu_pct": 705.9
+    },
+    {
+      "at_s": 1025.0,
+      "audit_bytes": 4874344288,
+      "other_cpu_pct": 126.8,
+      "plugin_total_kib": 165104,
+      "vault_total_kib": 1654224,
+      "workload_cpu_pct": 721.0
+    },
+    {
+      "at_s": 1030.01,
+      "audit_bytes": 4892671647,
+      "other_cpu_pct": 115.4,
+      "plugin_total_kib": 165104,
+      "vault_total_kib": 1654352,
+      "workload_cpu_pct": 701.8
+    },
+    {
+      "at_s": 1035.0,
+      "audit_bytes": 4911458487,
+      "other_cpu_pct": 143.7,
+      "plugin_total_kib": 165104,
+      "vault_total_kib": 1654608,
+      "workload_cpu_pct": 727.9
+    },
+    {
+      "at_s": 1040.0,
+      "audit_bytes": 4927338926,
+      "other_cpu_pct": 39.2,
+      "plugin_total_kib": 168560,
+      "vault_total_kib": 1654880,
+      "workload_cpu_pct": 679.7
+    },
+    {
+      "at_s": 1045.0,
+      "audit_bytes": 4944791692,
+      "other_cpu_pct": 89.1,
+      "plugin_total_kib": 168560,
+      "vault_total_kib": 1655296,
+      "workload_cpu_pct": 709.5
+    },
+    {
+      "at_s": 1050.01,
+      "audit_bytes": 4960721973,
+      "other_cpu_pct": 151.7,
+      "plugin_total_kib": 170464,
+      "vault_total_kib": 1656848,
+      "workload_cpu_pct": 697.2
+    },
+    {
+      "at_s": 1055.01,
+      "audit_bytes": 4979261977,
+      "other_cpu_pct": 91.7,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1656848,
+      "workload_cpu_pct": 718.9
+    },
+    {
+      "at_s": 1060.01,
+      "audit_bytes": 4997151710,
+      "other_cpu_pct": 73.8,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1656944,
+      "workload_cpu_pct": 757.1
+    },
+    {
+      "at_s": 1065.01,
+      "audit_bytes": 5015991224,
+      "other_cpu_pct": 216.8,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1657200,
+      "workload_cpu_pct": 677.6
+    },
+    {
+      "at_s": 1070.0,
+      "audit_bytes": 5033264607,
+      "other_cpu_pct": 79.0,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1657488,
+      "workload_cpu_pct": 734.5
+    },
+    {
+      "at_s": 1075.01,
+      "audit_bytes": 5052566366,
+      "other_cpu_pct": 143.6,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1657776,
+      "workload_cpu_pct": 714.5
+    },
+    {
+      "at_s": 1080.0,
+      "audit_bytes": 5069119885,
+      "other_cpu_pct": 39.8,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1659680,
+      "workload_cpu_pct": 723.9
+    },
+    {
+      "at_s": 1085.01,
+      "audit_bytes": 5087817022,
+      "other_cpu_pct": 34.9,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1659680,
+      "workload_cpu_pct": 723.2
+    },
+    {
+      "at_s": 1090.0,
+      "audit_bytes": 5105312567,
+      "other_cpu_pct": 34.6,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1659744,
+      "workload_cpu_pct": 752.4
+    },
+    {
+      "at_s": 1095.01,
+      "audit_bytes": 5124074898,
+      "other_cpu_pct": 147.9,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1660048,
+      "workload_cpu_pct": 733.8
+    },
+    {
+      "at_s": 1100.01,
+      "audit_bytes": 5137336410,
+      "other_cpu_pct": 199.2,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1660944,
+      "workload_cpu_pct": 680.1
+    },
+    {
+      "at_s": 1105.01,
+      "audit_bytes": 5155582643,
+      "other_cpu_pct": 167.3,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1661232,
+      "workload_cpu_pct": 702.8
+    },
+    {
+      "at_s": 1110.01,
+      "audit_bytes": 5171298480,
+      "other_cpu_pct": 170.6,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1662784,
+      "workload_cpu_pct": 717.1
+    },
+    {
+      "at_s": 1115.0,
+      "audit_bytes": 5189516368,
+      "other_cpu_pct": 150.6,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1662800,
+      "workload_cpu_pct": 732.4
+    },
+    {
+      "at_s": 1120.01,
+      "audit_bytes": 5206922113,
+      "other_cpu_pct": 76.9,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1662896,
+      "workload_cpu_pct": 744.6
+    },
+    {
+      "at_s": 1125.0,
+      "audit_bytes": 5226237603,
+      "other_cpu_pct": 45.0,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1663184,
+      "workload_cpu_pct": 749.2
+    },
+    {
+      "at_s": 1130.01,
+      "audit_bytes": 5243999551,
+      "other_cpu_pct": 38.9,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1663472,
+      "workload_cpu_pct": 746.8
+    },
+    {
+      "at_s": 1135.01,
+      "audit_bytes": 5262631060,
+      "other_cpu_pct": 29.6,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1663776,
+      "workload_cpu_pct": 704.2
+    },
+    {
+      "at_s": 1140.01,
+      "audit_bytes": 5279146282,
+      "other_cpu_pct": 110.4,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1665344,
+      "workload_cpu_pct": 703.6
+    },
+    {
+      "at_s": 1145.01,
+      "audit_bytes": 5298133397,
+      "other_cpu_pct": 43.4,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1665376,
+      "workload_cpu_pct": 749.2
+    },
+    {
+      "at_s": 1150.01,
+      "audit_bytes": 5315617147,
+      "other_cpu_pct": 100.7,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1665440,
+      "workload_cpu_pct": 731.3
+    },
+    {
+      "at_s": 1155.01,
+      "audit_bytes": 5334565046,
+      "other_cpu_pct": 39.6,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1674752,
+      "workload_cpu_pct": 736.5
+    },
+    {
+      "at_s": 1160.01,
+      "audit_bytes": 5350600270,
+      "other_cpu_pct": 45.5,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1675056,
+      "workload_cpu_pct": 656.5
+    },
+    {
+      "at_s": 1165.0,
+      "audit_bytes": 5367746684,
+      "other_cpu_pct": 123.2,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1675344,
+      "workload_cpu_pct": 652.2
+    },
+    {
+      "at_s": 1170.01,
+      "audit_bytes": 5383644911,
+      "other_cpu_pct": 45.9,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1676880,
+      "workload_cpu_pct": 742.2
+    },
+    {
+      "at_s": 1175.01,
+      "audit_bytes": 5402477340,
+      "other_cpu_pct": 43.8,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1676880,
+      "workload_cpu_pct": 741.1
+    },
+    {
+      "at_s": 1180.01,
+      "audit_bytes": 5420187271,
+      "other_cpu_pct": 55.4,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1676944,
+      "workload_cpu_pct": 741.2
+    },
+    {
+      "at_s": 1185.01,
+      "audit_bytes": 5438742118,
+      "other_cpu_pct": 85.3,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1677248,
+      "workload_cpu_pct": 726.6
+    },
+    {
+      "at_s": 1190.01,
+      "audit_bytes": 5456345753,
+      "other_cpu_pct": 58.2,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1677552,
+      "workload_cpu_pct": 737.0
+    },
+    {
+      "at_s": 1195.01,
+      "audit_bytes": 5475314957,
+      "other_cpu_pct": 56.0,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1677792,
+      "workload_cpu_pct": 738.0
+    },
+    {
+      "at_s": 1200.01,
+      "audit_bytes": 5491043188,
+      "other_cpu_pct": 125.5,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1679488,
+      "workload_cpu_pct": 705.1
+    },
+    {
+      "at_s": 1205.01,
+      "audit_bytes": 5509900698,
+      "other_cpu_pct": 69.1,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1679488,
+      "workload_cpu_pct": 742.2
+    },
+    {
+      "at_s": 1210.01,
+      "audit_bytes": 5527481889,
+      "other_cpu_pct": 39.5,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1679536,
+      "workload_cpu_pct": 739.5
+    },
+    {
+      "at_s": 1215.01,
+      "audit_bytes": 5546387486,
+      "other_cpu_pct": 106.5,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1679824,
+      "workload_cpu_pct": 729.1
+    },
+    {
+      "at_s": 1220.0,
+      "audit_bytes": 5562102903,
+      "other_cpu_pct": 76.6,
+      "plugin_total_kib": 178416,
+      "vault_total_kib": 1680112,
+      "workload_cpu_pct": 666.3
+    },
+    {
+      "at_s": 1225.01,
+      "audit_bytes": 5579025121,
+      "other_cpu_pct": 59.5,
+      "plugin_total_kib": 178512,
+      "vault_total_kib": 1680352,
+      "workload_cpu_pct": 671.2
+    },
+    {
+      "at_s": 1230.0,
+      "audit_bytes": 5593852236,
+      "other_cpu_pct": 148.7,
+      "plugin_total_kib": 178512,
+      "vault_total_kib": 1682656,
+      "workload_cpu_pct": 690.8
+    },
+    {
+      "at_s": 1235.0,
+      "audit_bytes": 5611032012,
+      "other_cpu_pct": 99.8,
+      "plugin_total_kib": 178512,
+      "vault_total_kib": 1682656,
+      "workload_cpu_pct": 718.8
+    },
+    {
+      "at_s": 1240.0,
+      "audit_bytes": 5627146820,
+      "other_cpu_pct": 36.1,
+      "plugin_total_kib": 178512,
+      "vault_total_kib": 1682656,
+      "workload_cpu_pct": 704.6
+    },
+    {
+      "at_s": 1245.0,
+      "audit_bytes": 5644935033,
+      "other_cpu_pct": 51.9,
+      "plugin_total_kib": 178512,
+      "vault_total_kib": 1682944,
+      "workload_cpu_pct": 735.7
+    },
+    {
+      "at_s": 1250.01,
+      "audit_bytes": 5660847516,
+      "other_cpu_pct": 57.3,
+      "plugin_total_kib": 178512,
+      "vault_total_kib": 1683232,
+      "workload_cpu_pct": 719.4
+    },
+    {
+      "at_s": 1255.01,
+      "audit_bytes": 5678355045,
+      "other_cpu_pct": 42.0,
+      "plugin_total_kib": 178512,
+      "vault_total_kib": 1683488,
+      "workload_cpu_pct": 743.7
+    },
+    {
+      "at_s": 1260.01,
+      "audit_bytes": 5693646525,
+      "other_cpu_pct": 35.0,
+      "plugin_total_kib": 178512,
+      "vault_total_kib": 1685280,
+      "workload_cpu_pct": 741.8
+    },
+    {
+      "at_s": 1265.01,
+      "audit_bytes": 5710805299,
+      "other_cpu_pct": 148.2,
+      "plugin_total_kib": 178512,
+      "vault_total_kib": 1685280,
+      "workload_cpu_pct": 715.2
+    },
+    {
+      "at_s": 1270.01,
+      "audit_bytes": 5726031320,
+      "other_cpu_pct": 107.9,
+      "plugin_total_kib": 178512,
+      "vault_total_kib": 1685296,
+      "workload_cpu_pct": 711.2
+    },
+    {
+      "at_s": 1275.01,
+      "audit_bytes": 5743071929,
+      "other_cpu_pct": 83.1,
+      "plugin_total_kib": 178512,
+      "vault_total_kib": 1685488,
+      "workload_cpu_pct": 734.8
+    },
+    {
+      "at_s": 1280.01,
+      "audit_bytes": 5757083259,
+      "other_cpu_pct": 179.7,
+      "plugin_total_kib": 178512,
+      "vault_total_kib": 1685728,
+      "workload_cpu_pct": 637.2
+    },
+    {
+      "at_s": 1285.0,
+      "audit_bytes": 5771938513,
+      "other_cpu_pct": 142.3,
+      "plugin_total_kib": 178512,
+      "vault_total_kib": 1686016,
+      "workload_cpu_pct": 650.0
+    },
+    {
+      "at_s": 1290.01,
+      "audit_bytes": 5786322570,
+      "other_cpu_pct": 81.9,
+      "plugin_total_kib": 178512,
+      "vault_total_kib": 1595472,
+      "workload_cpu_pct": 723.2
+    },
+    {
+      "at_s": 1295.01,
+      "audit_bytes": 5803229933,
+      "other_cpu_pct": 138.0,
+      "plugin_total_kib": 178512,
+      "vault_total_kib": 1595472,
+      "workload_cpu_pct": 694.2
+    },
+    {
+      "at_s": 1300.01,
+      "audit_bytes": 5818733066,
+      "other_cpu_pct": 79.5,
+      "plugin_total_kib": 178512,
+      "vault_total_kib": 1595488,
+      "workload_cpu_pct": 749.5
+    },
+    {
+      "at_s": 1305.0,
+      "audit_bytes": 5836144572,
+      "other_cpu_pct": 37.6,
+      "plugin_total_kib": 178512,
+      "vault_total_kib": 1595584,
+      "workload_cpu_pct": 744.8
+    },
+    {
+      "at_s": 1310.01,
+      "audit_bytes": 5852359656,
+      "other_cpu_pct": 47.0,
+      "plugin_total_kib": 178512,
+      "vault_total_kib": 1595872,
+      "workload_cpu_pct": 737.4
+    },
+    {
+      "at_s": 1315.01,
+      "audit_bytes": 5869675094,
+      "other_cpu_pct": 104.6,
+      "plugin_total_kib": 178512,
+      "vault_total_kib": 1596160,
+      "workload_cpu_pct": 728.9
+    },
+    {
+      "at_s": 1320.0,
+      "audit_bytes": 5884094521,
+      "other_cpu_pct": 48.6,
+      "plugin_total_kib": 178512,
+      "vault_total_kib": 1598000,
+      "workload_cpu_pct": 719.3
+    },
+    {
+      "at_s": 1325.0,
+      "audit_bytes": 5901855515,
+      "other_cpu_pct": 47.6,
+      "plugin_total_kib": 178512,
+      "vault_total_kib": 1598016,
+      "workload_cpu_pct": 731.0
+    },
+    {
+      "at_s": 1330.01,
+      "audit_bytes": 5917733938,
+      "other_cpu_pct": 112.2,
+      "plugin_total_kib": 178512,
+      "vault_total_kib": 1598016,
+      "workload_cpu_pct": 715.1
+    },
+    {
+      "at_s": 1335.0,
+      "audit_bytes": 5935041636,
+      "other_cpu_pct": 77.6,
+      "plugin_total_kib": 178512,
+      "vault_total_kib": 1598160,
+      "workload_cpu_pct": 717.9
+    },
+    {
+      "at_s": 1340.01,
+      "audit_bytes": 5949702804,
+      "other_cpu_pct": 72.1,
+      "plugin_total_kib": 178528,
+      "vault_total_kib": 1598448,
+      "workload_cpu_pct": 654.7
+    },
+    {
+      "at_s": 1345.01,
+      "audit_bytes": 5965462851,
+      "other_cpu_pct": 155.4,
+      "plugin_total_kib": 178528,
+      "vault_total_kib": 1598736,
+      "workload_cpu_pct": 626.3
+    },
+    {
+      "at_s": 1350.0,
+      "audit_bytes": 5979517792,
+      "other_cpu_pct": 70.8,
+      "plugin_total_kib": 178528,
+      "vault_total_kib": 1600512,
+      "workload_cpu_pct": 729.3
+    },
+    {
+      "at_s": 1355.0,
+      "audit_bytes": 5996735982,
+      "other_cpu_pct": 40.8,
+      "plugin_total_kib": 178528,
+      "vault_total_kib": 1600512,
+      "workload_cpu_pct": 732.7
+    },
+    {
+      "at_s": 1360.01,
+      "audit_bytes": 6013011164,
+      "other_cpu_pct": 59.9,
+      "plugin_total_kib": 178528,
+      "vault_total_kib": 1600512,
+      "workload_cpu_pct": 740.2
+    },
+    {
+      "at_s": 1365.01,
+      "audit_bytes": 6030247128,
+      "other_cpu_pct": 112.0,
+      "plugin_total_kib": 178528,
+      "vault_total_kib": 1601280,
+      "workload_cpu_pct": 716.9
+    },
+    {
+      "at_s": 1370.0,
+      "audit_bytes": 6046233562,
+      "other_cpu_pct": 42.5,
+      "plugin_total_kib": 178528,
+      "vault_total_kib": 1601568,
+      "workload_cpu_pct": 722.8
+    },
+    {
+      "at_s": 1375.01,
+      "audit_bytes": 6063830571,
+      "other_cpu_pct": 45.0,
+      "plugin_total_kib": 178528,
+      "vault_total_kib": 1603520,
+      "workload_cpu_pct": 709.5
+    },
+    {
+      "at_s": 1380.0,
+      "audit_bytes": 6078663456,
+      "other_cpu_pct": 107.8,
+      "plugin_total_kib": 178528,
+      "vault_total_kib": 1605296,
+      "workload_cpu_pct": 717.9
+    },
+    {
+      "at_s": 1385.01,
+      "audit_bytes": 6095786100,
+      "other_cpu_pct": 36.7,
+      "plugin_total_kib": 178528,
+      "vault_total_kib": 1605296,
+      "workload_cpu_pct": 731.3
+    },
+    {
+      "at_s": 1390.01,
+      "audit_bytes": 6111977410,
+      "other_cpu_pct": 57.2,
+      "plugin_total_kib": 178528,
+      "vault_total_kib": 1605296,
+      "workload_cpu_pct": 726.2
+    },
+    {
+      "at_s": 1395.01,
+      "audit_bytes": 6129274062,
+      "other_cpu_pct": 169.1,
+      "plugin_total_kib": 178544,
+      "vault_total_kib": 1605440,
+      "workload_cpu_pct": 702.7
+    },
+    {
+      "at_s": 1400.01,
+      "audit_bytes": 6143116093,
+      "other_cpu_pct": 170.1,
+      "plugin_total_kib": 179120,
+      "vault_total_kib": 1605744,
+      "workload_cpu_pct": 632.4
+    },
+    {
+      "at_s": 1405.0,
+      "audit_bytes": 6158390311,
+      "other_cpu_pct": 142.5,
+      "plugin_total_kib": 180016,
+      "vault_total_kib": 1606032,
+      "workload_cpu_pct": 656.6
+    },
+    {
+      "at_s": 1410.0,
+      "audit_bytes": 6172088949,
+      "other_cpu_pct": 47.3,
+      "plugin_total_kib": 180016,
+      "vault_total_kib": 1608592,
+      "workload_cpu_pct": 728.8
+    },
+    {
+      "at_s": 1415.01,
+      "audit_bytes": 6188918001,
+      "other_cpu_pct": 85.7,
+      "plugin_total_kib": 180016,
+      "vault_total_kib": 1608592,
+      "workload_cpu_pct": 730.9
+    },
+    {
+      "at_s": 1420.0,
+      "audit_bytes": 6204909172,
+      "other_cpu_pct": 38.5,
+      "plugin_total_kib": 183200,
+      "vault_total_kib": 1609424,
+      "workload_cpu_pct": 735.3
+    },
+    {
+      "at_s": 1425.0,
+      "audit_bytes": 6222472751,
+      "other_cpu_pct": 46.4,
+      "plugin_total_kib": 183200,
+      "vault_total_kib": 1609568,
+      "workload_cpu_pct": 734.7
+    },
+    {
+      "at_s": 1430.01,
+      "audit_bytes": 6238188231,
+      "other_cpu_pct": 129.9,
+      "plugin_total_kib": 183200,
+      "vault_total_kib": 1609872,
+      "workload_cpu_pct": 707.3
+    },
+    {
+      "at_s": 1435.01,
+      "audit_bytes": 6255209180,
+      "other_cpu_pct": 80.7,
+      "plugin_total_kib": 183200,
+      "vault_total_kib": 1610112,
+      "workload_cpu_pct": 726.4
+    },
+    {
+      "at_s": 1440.0,
+      "audit_bytes": 6269917333,
+      "other_cpu_pct": 33.5,
+      "plugin_total_kib": 183200,
+      "vault_total_kib": 1616304,
+      "workload_cpu_pct": 733.5
+    },
+    {
+      "at_s": 1445.0,
+      "audit_bytes": 6287266801,
+      "other_cpu_pct": 116.4,
+      "plugin_total_kib": 183232,
+      "vault_total_kib": 1617584,
+      "workload_cpu_pct": 709.1
+    },
+    {
+      "at_s": 1450.01,
+      "audit_bytes": 6302966497,
+      "other_cpu_pct": 39.9,
+      "plugin_total_kib": 183232,
+      "vault_total_kib": 1617600,
+      "workload_cpu_pct": 738.7
+    },
+    {
+      "at_s": 1455.01,
+      "audit_bytes": 6320389127,
+      "other_cpu_pct": 54.9,
+      "plugin_total_kib": 183232,
+      "vault_total_kib": 1617840,
+      "workload_cpu_pct": 715.8
+    },
+    {
+      "at_s": 1460.0,
+      "audit_bytes": 6334806178,
+      "other_cpu_pct": 43.8,
+      "plugin_total_kib": 183232,
+      "vault_total_kib": 1618080,
+      "workload_cpu_pct": 659.0
+    },
+    {
+      "at_s": 1465.01,
+      "audit_bytes": 6349880848,
+      "other_cpu_pct": 89.0,
+      "plugin_total_kib": 183232,
+      "vault_total_kib": 1618368,
+      "workload_cpu_pct": 658.3
+    },
+    {
+      "at_s": 1470.0,
+      "audit_bytes": 6362305088,
+      "other_cpu_pct": 37.5,
+      "plugin_total_kib": 183232,
+      "vault_total_kib": 1620304,
+      "workload_cpu_pct": 735.8
+    },
+    {
+      "at_s": 1475.01,
+      "audit_bytes": 6378513764,
+      "other_cpu_pct": 52.4,
+      "plugin_total_kib": 183232,
+      "vault_total_kib": 1605200,
+      "workload_cpu_pct": 720.7
+    },
+    {
+      "at_s": 1480.0,
+      "audit_bytes": 6393312051,
+      "other_cpu_pct": 107.0,
+      "plugin_total_kib": 183232,
+      "vault_total_kib": 1600640,
+      "workload_cpu_pct": 716.2
+    },
+    {
+      "at_s": 1485.01,
+      "audit_bytes": 6409466625,
+      "other_cpu_pct": 34.9,
+      "plugin_total_kib": 183232,
+      "vault_total_kib": 1600448,
+      "workload_cpu_pct": 743.2
+    },
+    {
+      "at_s": 1490.01,
+      "audit_bytes": 6424525577,
+      "other_cpu_pct": 34.6,
+      "plugin_total_kib": 183232,
+      "vault_total_kib": 1600752,
+      "workload_cpu_pct": 736.9
+    },
+    {
+      "at_s": 1495.01,
+      "audit_bytes": 6440893124,
+      "other_cpu_pct": 124.5,
+      "plugin_total_kib": 183232,
+      "vault_total_kib": 1601056,
+      "workload_cpu_pct": 712.7
+    },
+    {
+      "at_s": 1500.0,
+      "audit_bytes": 6454808351,
+      "other_cpu_pct": 35.3,
+      "plugin_total_kib": 183232,
+      "vault_total_kib": 1602976,
+      "workload_cpu_pct": 730.0
+    },
+    {
+      "at_s": 1505.01,
+      "audit_bytes": 6471233572,
+      "other_cpu_pct": 63.6,
+      "plugin_total_kib": 183232,
+      "vault_total_kib": 1603168,
+      "workload_cpu_pct": 718.8
+    },
+    {
+      "at_s": 1510.01,
+      "audit_bytes": 6486375180,
+      "other_cpu_pct": 34.1,
+      "plugin_total_kib": 183232,
+      "vault_total_kib": 1603184,
+      "workload_cpu_pct": 744.5
+    },
+    {
+      "at_s": 1515.0,
+      "audit_bytes": 6502004091,
+      "other_cpu_pct": 80.3,
+      "plugin_total_kib": 183232,
+      "vault_total_kib": 1601536,
+      "workload_cpu_pct": 719.3
+    },
+    {
+      "at_s": 1520.0,
+      "audit_bytes": 6515467866,
+      "other_cpu_pct": 34.8,
+      "plugin_total_kib": 183232,
+      "vault_total_kib": 1601824,
+      "workload_cpu_pct": 669.7
+    },
+    {
+      "at_s": 1525.01,
+      "audit_bytes": 6529999547,
+      "other_cpu_pct": 75.5,
+      "plugin_total_kib": 183232,
+      "vault_total_kib": 1602112,
+      "workload_cpu_pct": 647.2
+    },
+    {
+      "at_s": 1530.0,
+      "audit_bytes": 6542529045,
+      "other_cpu_pct": 120.4,
+      "plugin_total_kib": 183232,
+      "vault_total_kib": 1604400,
+      "workload_cpu_pct": 714.3
+    },
+    {
+      "at_s": 1535.01,
+      "audit_bytes": 6558281937,
+      "other_cpu_pct": 46.6,
+      "plugin_total_kib": 183232,
+      "vault_total_kib": 1510800,
+      "workload_cpu_pct": 730.4
+    },
+    {
+      "at_s": 1540.01,
+      "audit_bytes": 6573137086,
+      "other_cpu_pct": 30.9,
+      "plugin_total_kib": 183232,
+      "vault_total_kib": 1509184,
+      "workload_cpu_pct": 737.8
+    },
+    {
+      "at_s": 1545.01,
+      "audit_bytes": 6589309122,
+      "other_cpu_pct": 101.8,
+      "plugin_total_kib": 183232,
+      "vault_total_kib": 1509168,
+      "workload_cpu_pct": 721.9
+    },
+    {
+      "at_s": 1550.01,
+      "audit_bytes": 6603891026,
+      "other_cpu_pct": 81.4,
+      "plugin_total_kib": 183232,
+      "vault_total_kib": 1509472,
+      "workload_cpu_pct": 724.5
+    },
+    {
+      "at_s": 1555.0,
+      "audit_bytes": 6620220329,
+      "other_cpu_pct": 41.8,
+      "plugin_total_kib": 183232,
+      "vault_total_kib": 1509776,
+      "workload_cpu_pct": 716.1
+    },
+    {
+      "at_s": 1560.01,
+      "audit_bytes": 6634250892,
+      "other_cpu_pct": 103.2,
+      "plugin_total_kib": 183232,
+      "vault_total_kib": 1512160,
+      "workload_cpu_pct": 699.5
+    },
+    {
+      "at_s": 1565.01,
+      "audit_bytes": 6649892682,
+      "other_cpu_pct": 106.7,
+      "plugin_total_kib": 183232,
+      "vault_total_kib": 1512160,
+      "workload_cpu_pct": 725.7
+    },
+    {
+      "at_s": 1570.0,
+      "audit_bytes": 6664581974,
+      "other_cpu_pct": 35.0,
+      "plugin_total_kib": 183232,
+      "vault_total_kib": 1512160,
+      "workload_cpu_pct": 733.8
+    },
+    {
+      "at_s": 1575.01,
+      "audit_bytes": 6680915798,
+      "other_cpu_pct": 69.6,
+      "plugin_total_kib": 188256,
+      "vault_total_kib": 1512272,
+      "workload_cpu_pct": 724.3
+    },
+    {
+      "at_s": 1580.0,
+      "audit_bytes": 6694269047,
+      "other_cpu_pct": 88.2,
+      "plugin_total_kib": 188256,
+      "vault_total_kib": 1512576,
+      "workload_cpu_pct": 646.5
+    },
+    {
+      "at_s": 1585.01,
+      "audit_bytes": 6708526601,
+      "other_cpu_pct": 79.9,
+      "plugin_total_kib": 188256,
+      "vault_total_kib": 1512864,
+      "workload_cpu_pct": 668.4
+    },
+    {
+      "at_s": 1590.01,
+      "audit_bytes": 6721256499,
+      "other_cpu_pct": 128.3,
+      "plugin_total_kib": 188256,
+      "vault_total_kib": 1514784,
+      "workload_cpu_pct": 677.4
+    },
+    {
+      "at_s": 1595.01,
+      "audit_bytes": 6736455570,
+      "other_cpu_pct": 120.9,
+      "plugin_total_kib": 188256,
+      "vault_total_kib": 1449648,
+      "workload_cpu_pct": 691.4
+    },
+    {
+      "at_s": 1600.01,
+      "audit_bytes": 6750903289,
+      "other_cpu_pct": 157.0,
+      "plugin_total_kib": 189872,
+      "vault_total_kib": 1440160,
+      "workload_cpu_pct": 703.5
+    },
+    {
+      "at_s": 1605.01,
+      "audit_bytes": 6767203240,
+      "other_cpu_pct": 42.1,
+      "plugin_total_kib": 189872,
+      "vault_total_kib": 1402976,
+      "workload_cpu_pct": 727.1
+    },
+    {
+      "at_s": 1610.01,
+      "audit_bytes": 6782107710,
+      "other_cpu_pct": 156.2,
+      "plugin_total_kib": 189872,
+      "vault_total_kib": 1403264,
+      "workload_cpu_pct": 688.5
+    },
+    {
+      "at_s": 1615.0,
+      "audit_bytes": 6797872792,
+      "other_cpu_pct": 75.7,
+      "plugin_total_kib": 189872,
+      "vault_total_kib": 1403552,
+      "workload_cpu_pct": 716.6
+    },
+    {
+      "at_s": 1620.01,
+      "audit_bytes": 6811645250,
+      "other_cpu_pct": 61.0,
+      "plugin_total_kib": 189872,
+      "vault_total_kib": 1405936,
+      "workload_cpu_pct": 729.8
+    },
+    {
+      "at_s": 1625.01,
+      "audit_bytes": 6828021939,
+      "other_cpu_pct": 45.9,
+      "plugin_total_kib": 189872,
+      "vault_total_kib": 1405984,
+      "workload_cpu_pct": 738.4
+    },
+    {
+      "at_s": 1630.01,
+      "audit_bytes": 6842317758,
+      "other_cpu_pct": 43.3,
+      "plugin_total_kib": 189872,
+      "vault_total_kib": 1406000,
+      "workload_cpu_pct": 729.6
+    },
+    {
+      "at_s": 1635.01,
+      "audit_bytes": 6858280903,
+      "other_cpu_pct": 83.9,
+      "plugin_total_kib": 189872,
+      "vault_total_kib": 1406096,
+      "workload_cpu_pct": 720.7
+    },
+    {
+      "at_s": 1640.0,
+      "audit_bytes": 6871457566,
+      "other_cpu_pct": 43.9,
+      "plugin_total_kib": 189872,
+      "vault_total_kib": 1406768,
+      "workload_cpu_pct": 651.1
+    },
+    {
+      "at_s": 1645.01,
+      "audit_bytes": 6885452930,
+      "other_cpu_pct": 68.1,
+      "plugin_total_kib": 189872,
+      "vault_total_kib": 1407056,
+      "workload_cpu_pct": 633.7
+    },
+    {
+      "at_s": 1650.0,
+      "audit_bytes": 6898730982,
+      "other_cpu_pct": 45.0,
+      "plugin_total_kib": 189872,
+      "vault_total_kib": 1412880,
+      "workload_cpu_pct": 738.1
+    },
+    {
+      "at_s": 1655.01,
+      "audit_bytes": 6914805061,
+      "other_cpu_pct": 46.6,
+      "plugin_total_kib": 189984,
+      "vault_total_kib": 1415984,
+      "workload_cpu_pct": 720.6
+    },
+    {
+      "at_s": 1660.01,
+      "audit_bytes": 6929492401,
+      "other_cpu_pct": 111.9,
+      "plugin_total_kib": 189984,
+      "vault_total_kib": 1414016,
+      "workload_cpu_pct": 713.5
+    },
+    {
+      "at_s": 1665.01,
+      "audit_bytes": 6945268176,
+      "other_cpu_pct": 86.5,
+      "plugin_total_kib": 189984,
+      "vault_total_kib": 1414112,
+      "workload_cpu_pct": 719.1
+    },
+    {
+      "at_s": 1670.01,
+      "audit_bytes": 6960015356,
+      "other_cpu_pct": 59.8,
+      "plugin_total_kib": 189984,
+      "vault_total_kib": 1414400,
+      "workload_cpu_pct": 720.8
+    },
+    {
+      "at_s": 1675.0,
+      "audit_bytes": 6976072026,
+      "other_cpu_pct": 44.9,
+      "plugin_total_kib": 189984,
+      "vault_total_kib": 1414640,
+      "workload_cpu_pct": 716.7
+    },
+    {
+      "at_s": 1680.01,
+      "audit_bytes": 6989440314,
+      "other_cpu_pct": 109.4,
+      "plugin_total_kib": 192688,
+      "vault_total_kib": 1419072,
+      "workload_cpu_pct": 721.2
+    },
+    {
+      "at_s": 1685.01,
+      "audit_bytes": 7005601064,
+      "other_cpu_pct": 58.3,
+      "plugin_total_kib": 196752,
+      "vault_total_kib": 1419072,
+      "workload_cpu_pct": 727.6
+    },
+    {
+      "at_s": 1690.01,
+      "audit_bytes": 7020402021,
+      "other_cpu_pct": 49.0,
+      "plugin_total_kib": 196752,
+      "vault_total_kib": 1419072,
+      "workload_cpu_pct": 727.9
+    },
+    {
+      "at_s": 1695.01,
+      "audit_bytes": 7036095778,
+      "other_cpu_pct": 137.7,
+      "plugin_total_kib": 196752,
+      "vault_total_kib": 1420704,
+      "workload_cpu_pct": 671.8
+    },
+    {
+      "at_s": 1700.01,
+      "audit_bytes": 7046695111,
+      "other_cpu_pct": 57.6,
+      "plugin_total_kib": 196752,
+      "vault_total_kib": 1421472,
+      "workload_cpu_pct": 665.9
+    },
+    {
+      "at_s": 1705.01,
+      "audit_bytes": 7060958280,
+      "other_cpu_pct": 52.2,
+      "plugin_total_kib": 196752,
+      "vault_total_kib": 1421776,
+      "workload_cpu_pct": 652.2
+    },
+    {
+      "at_s": 1710.0,
+      "audit_bytes": 7073184973,
+      "other_cpu_pct": 113.1,
+      "plugin_total_kib": 196752,
+      "vault_total_kib": 1427536,
+      "workload_cpu_pct": 695.7
+    },
+    {
+      "at_s": 1715.01,
+      "audit_bytes": 7087852174,
+      "other_cpu_pct": 82.0,
+      "plugin_total_kib": 196752,
+      "vault_total_kib": 1351808,
+      "workload_cpu_pct": 708.5
+    },
+    {
+      "at_s": 1720.01,
+      "audit_bytes": 7101696633,
+      "other_cpu_pct": 47.0,
+      "plugin_total_kib": 196752,
+      "vault_total_kib": 1338336,
+      "workload_cpu_pct": 735.0
+    },
+    {
+      "at_s": 1725.0,
+      "audit_bytes": 7116627261,
+      "other_cpu_pct": 179.5,
+      "plugin_total_kib": 196752,
+      "vault_total_kib": 1322256,
+      "workload_cpu_pct": 699.1
+    },
+    {
+      "at_s": 1730.01,
+      "audit_bytes": 7129685239,
+      "other_cpu_pct": 152.0,
+      "plugin_total_kib": 196752,
+      "vault_total_kib": 1318752,
+      "workload_cpu_pct": 709.3
+    },
+    {
+      "at_s": 1735.0,
+      "audit_bytes": 7144675579,
+      "other_cpu_pct": 54.5,
+      "plugin_total_kib": 196752,
+      "vault_total_kib": 1319296,
+      "workload_cpu_pct": 736.9
+    },
+    {
+      "at_s": 1740.01,
+      "audit_bytes": 7157776101,
+      "other_cpu_pct": 67.5,
+      "plugin_total_kib": 196752,
+      "vault_total_kib": 1322176,
+      "workload_cpu_pct": 706.3
+    },
+    {
+      "at_s": 1745.01,
+      "audit_bytes": 7172795413,
+      "other_cpu_pct": 94.8,
+      "plugin_total_kib": 196752,
+      "vault_total_kib": 1322192,
+      "workload_cpu_pct": 710.0
+    },
+    {
+      "at_s": 1750.01,
+      "audit_bytes": 7186373602,
+      "other_cpu_pct": 58.0,
+      "plugin_total_kib": 196752,
+      "vault_total_kib": 1322192,
+      "workload_cpu_pct": 727.9
+    },
+    {
+      "at_s": 1755.01,
+      "audit_bytes": 7201744399,
+      "other_cpu_pct": 47.0,
+      "plugin_total_kib": 196752,
+      "vault_total_kib": 1322192,
+      "workload_cpu_pct": 736.5
+    },
+    {
+      "at_s": 1760.01,
+      "audit_bytes": 7213858004,
+      "other_cpu_pct": 177.5,
+      "plugin_total_kib": 196752,
+      "vault_total_kib": 1322496,
+      "workload_cpu_pct": 625.8
+    },
+    {
+      "at_s": 1765.01,
+      "audit_bytes": 7227067054,
+      "other_cpu_pct": 66.6,
+      "plugin_total_kib": 196752,
+      "vault_total_kib": 1322784,
+      "workload_cpu_pct": 631.0
+    },
+    {
+      "at_s": 1770.01,
+      "audit_bytes": 7238383824,
+      "other_cpu_pct": 47.4,
+      "plugin_total_kib": 196768,
+      "vault_total_kib": 1324896,
+      "workload_cpu_pct": 643.1
+    },
+    {
+      "at_s": 1775.01,
+      "audit_bytes": 7252941971,
+      "other_cpu_pct": 120.5,
+      "plugin_total_kib": 196768,
+      "vault_total_kib": 1295456,
+      "workload_cpu_pct": 705.1
+    },
+    {
+      "at_s": 1780.0,
+      "audit_bytes": 7266254644,
+      "other_cpu_pct": 83.8,
+      "plugin_total_kib": 196768,
+      "vault_total_kib": 1282384,
+      "workload_cpu_pct": 733.9
+    },
+    {
+      "at_s": 1785.01,
+      "audit_bytes": 7281349415,
+      "other_cpu_pct": 54.4,
+      "plugin_total_kib": 196768,
+      "vault_total_kib": 1282992,
+      "workload_cpu_pct": 723.6
+    },
+    {
+      "at_s": 1790.01,
+      "audit_bytes": 7295286725,
+      "other_cpu_pct": 43.3,
+      "plugin_total_kib": 196768,
+      "vault_total_kib": 1283296,
+      "workload_cpu_pct": 739.0
+    },
+    {
+      "at_s": 1795.01,
+      "audit_bytes": 7310176240,
+      "other_cpu_pct": 104.2,
+      "plugin_total_kib": 196768,
+      "vault_total_kib": 1283600,
+      "workload_cpu_pct": 705.5
+    }
+  ],
+  "setup": [
+    {
+      "concurrency": 8,
+      "error_types": {},
+      "errors": 0,
+      "operation": "generate",
+      "p50_ms": 305.19,
+      "p95_ms": 405.501,
+      "p99_ms": 496.497,
+      "requests": 2000,
+      "requests_per_second": 24.697,
+      "seconds": 80.981946,
+      "successes": 2000
+    }
+  ],
+  "timed_start": "2026-12-17T19:24:53.749112+00:00",
+  "tls": true,
+  "vault": "v2.2.2+ent",
+  "version": "v0.5.0-dev",
+  "voters": 3
+}

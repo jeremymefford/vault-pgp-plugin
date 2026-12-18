@@ -1,0 +1,18 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
+  - package-ecosystem: gomod
+    directories:
+      - "/"
+      - "/scripts/compat/gopen"
+    schedule:
+      interval: weekly
+  - package-ecosystem: cargo
+    directories:
+      - "/scripts/interop"
+      - "/scripts/compat/sq"
+    schedule:
+      interval: weekly

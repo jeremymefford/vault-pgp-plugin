@@ -1,0 +1,10 @@
+# Compose override for an existing service named vault.
+services:
+  vault:
+    volumes:
+      - type: bind
+        source: /opt/vault/pgp-plugins
+        target: /vault/pgp-plugins
+        read_only: true
+        bind:
+          create_host_path: false

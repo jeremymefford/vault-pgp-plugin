@@ -1,0 +1,47 @@
+# Build outputs, integration peers and local metrics
+/bin/
+/dist/
+target/
+*.test
+*.prof
+*.pprof
+/coverage.*
+/benchmark.json
+/rotation.json
+/soak.json
+/elections.json
+*.log
+__pycache__/
+*.py[cod]
+/go.work
+/go.work.sum
+
+# Credentials, Vault lab state and OpenPGP exports
+.env
+.env.*
+!.env.example
+.lab/
+.vault*
+.gnupg/
+*.hclic
+*.pem
+*.key
+*.p12
+*.pfx
+*.asc
+*.pgp
+*.gpg
+*.kbx
+*.snap
+*.snapshot
+*.tfstate*
+audit.json
+audit.json.*
+!internal/message/testdata/rfc9980-a3-public.asc
+!internal/message/testdata/rfc9980-a3-signature.asc
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
+*.swp

@@ -1,0 +1,221 @@
+{
+  "arch": "arm64",
+  "audit": "file",
+  "cpus": 10,
+  "diagnostics": {
+    "audit_errors": {},
+    "matching_audit_records": {},
+    "response_ids_500": 0,
+    "server_warnings_errors": {
+      "node1": {
+        "connection refused": 2,
+        "rpc error": 423,
+        "unclassified": 455
+      },
+      "node2": {
+        "rpc error": 349,
+        "unclassified": 369
+      },
+      "node3": {
+        "context canceled": 1,
+        "rpc error": 773,
+        "unclassified": 773
+      }
+    }
+  },
+  "failure": "Error outside transition",
+  "ok": false,
+  "os": "Darwin",
+  "plugin_sha256": "e0ac80da9a32783545d191ee7c00c266fdfb7cca20358284176e1a79f33f172f",
+  "raw": [
+    {
+      "all_ready_ms": 2508.9,
+      "causes_500": {
+        "local node not active but active cluster node not found": 33
+      },
+      "errors_after_grace": 0,
+      "errors_after_leader_ready": 199,
+      "errors_before_step": 0,
+      "families_500": {
+        "kv": 4,
+        "pgp": 29
+      },
+      "first_500_ms": 1147.4,
+      "ingress_500": {
+        "node1": 27,
+        "node3": 6
+      },
+      "last_500_ms": 1308.5,
+      "last_error_ms": 2332.8,
+      "new": "node2",
+      "old": "node1",
+      "operations_500": {
+        "decrypt": 2,
+        "decrypt-verify": 3,
+        "encrypt": 4,
+        "encrypt-keyring": 4,
+        "keys": 2,
+        "kv": 4,
+        "sign": 5,
+        "sign-encrypt": 5,
+        "verify": 4
+      },
+      "ready_ms": 1681.1,
+      "redirects": {
+        "to_node1": 196,
+        "to_node2": 300
+      },
+      "status": {
+        "307": 496,
+        "500": 33,
+        "503": 4
+      },
+      "successes": {
+        "kv": 1633,
+        "pgp": 13349
+      }
+    },
+    {
+      "all_ready_ms": 2587.9,
+      "causes_500": {
+        "local node not active but active cluster node not found": 53
+      },
+      "errors_after_grace": 0,
+      "errors_after_leader_ready": 214,
+      "errors_before_step": 0,
+      "families_500": {
+        "kv": 6,
+        "pgp": 47
+      },
+      "first_500_ms": 1120.3,
+      "ingress_500": {
+        "node2": 45,
+        "node3": 8
+      },
+      "last_500_ms": 1394.8,
+      "last_error_ms": 2431.4,
+      "new": "node1",
+      "old": "node2",
+      "operations_500": {
+        "decrypt": 5,
+        "decrypt-verify": 8,
+        "encrypt": 4,
+        "encrypt-keyring": 4,
+        "keys": 4,
+        "kv": 6,
+        "sign": 6,
+        "sign-encrypt": 9,
+        "verify": 7
+      },
+      "ready_ms": 1737.5,
+      "redirects": {
+        "to_node1": 291,
+        "to_node2": 235
+      },
+      "status": {
+        "307": 526,
+        "500": 53
+      },
+      "successes": {
+        "kv": 1756,
+        "pgp": 13780
+      }
+    },
+    {
+      "all_ready_ms": 2531.0,
+      "causes_500": {
+        "local node not active but active cluster node not found": 45
+      },
+      "errors_after_grace": 0,
+      "errors_after_leader_ready": 209,
+      "errors_before_step": 0,
+      "families_500": {
+        "kv": 5,
+        "pgp": 40
+      },
+      "first_500_ms": 1122.4,
+      "ingress_500": {
+        "node1": 36,
+        "node3": 9
+      },
+      "last_500_ms": 1318.8,
+      "last_error_ms": 2381.6,
+      "new": "node2",
+      "old": "node1",
+      "operations_500": {
+        "decrypt": 5,
+        "decrypt-verify": 7,
+        "encrypt": 6,
+        "encrypt-keyring": 4,
+        "keys": 9,
+        "kv": 5,
+        "sign": 4,
+        "sign-encrypt": 3,
+        "verify": 2
+      },
+      "ready_ms": 1686.0,
+      "redirects": {
+        "to_node1": 208,
+        "to_node2": 294
+      },
+      "status": {
+        "307": 502,
+        "500": 45,
+        "503": 1
+      },
+      "successes": {
+        "kv": 1741,
+        "pgp": 13779
+      }
+    }
+  ],
+  "sdk": [
+    {
+      "errors": 0,
+      "http_status": {
+        "200": 14024,
+        "307": 98,
+        "500": 16
+      },
+      "max_ms": 3248,
+      "new": "node1",
+      "old": "node2",
+      "ready_ms": 1683.9,
+      "retried_successes": 24,
+      "successes": 14024
+    },
+    {
+      "errors": 0,
+      "http_status": {
+        "200": 13796,
+        "307": 97,
+        "500": 17
+      },
+      "max_ms": 3267,
+      "new": "node2",
+      "old": "node1",
+      "ready_ms": 1736.7,
+      "retried_successes": 24,
+      "successes": 13796
+    },
+    {
+      "errors": 0,
+      "http_status": {
+        "200": 14134,
+        "307": 84,
+        "500": 16
+      },
+      "max_ms": 3188,
+      "new": "node1",
+      "old": "node2",
+      "ready_ms": 1662.0,
+      "retried_successes": 24,
+      "successes": 14134
+    }
+  ],
+  "started_utc": "2026-12-17T19:19:01.258734+00:00",
+  "tls": true,
+  "vault": "v2.2.2+ent",
+  "version": "v0.5.0-dev",
+  "voters": 3
+}

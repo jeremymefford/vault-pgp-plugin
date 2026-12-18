@@ -1,0 +1,63 @@
+name: Vault OpenPGP checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: '1.26.6'
+      - run: go mod download && go mod verify
+      - run: go mod tidy -diff
+      - run: make check-source vet test race
+      - name: Disposable GnuPG interoperability and offline subkeys
+        env:
+          VAULT_PGP_TEST_GPG: '1'
+          VPGP_GPG_TEST: '1'
+        run: |
+          gpg --version
+          gpgconf --version
+          go test -count=1 -v -run 'TestGnuPG|TestEmbeddedFromGnuPG|TestEmbeddedGnuPG' ./internal/cert ./internal/message
+      - name: Locked Rust interoperability
+        run: |
+          cargo --version
+          make interop
+
+  package:
+    needs: checks
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: '1.26.6'
+      - name: Build and verify twice
+        run: |
+          go mod download
+          go mod verify
+          python3 -I -B scripts/package-release.py --out "$RUNNER_TEMP/first"
+          python3 -I -B scripts/package-release.py --out "$RUNNER_TEMP/second"
+          python3 -I -B scripts/package-release.py --verify --out "$RUNNER_TEMP/second"
+          cmp "$RUNNER_TEMP/first/SHA256SUMS" "$RUNNER_TEMP/second/SHA256SUMS"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: vault-pgp-packages
+          retention-days: 7
+          path: ${{ runner.temp }}/second/
+          if-no-files-found: error
+          compression-level: 0

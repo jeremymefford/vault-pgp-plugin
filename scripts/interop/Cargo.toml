@@ -1,0 +1,13 @@
+[package]
+name = "rpgp-check"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+[[bin]]
+name = "rpgp-check"
+path = "peer.rs"
+
+[dependencies]
+pgp = { version = "=0.22.1", features = ["pqc"] }
+rand = "=0.8.8"

@@ -1,0 +1,20 @@
+# Strategic merge patch for the existing vault StatefulSet.
+# Install the verified plugin on every eligible node before rollout.
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: vault
+spec:
+  template:
+    spec:
+      containers:
+        - name: vault
+          volumeMounts:
+            - name: pgp-plugins
+              mountPath: /vault/pgp-plugins
+              readOnly: true
+      volumes:
+        - name: pgp-plugins
+          hostPath:
+            path: /opt/vault/pgp-plugins
+            type: Directory

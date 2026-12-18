@@ -1,0 +1,724 @@
+{
+  "arch": "arm64",
+  "audit": "file",
+  "caught_up": true,
+  "cpus": 10,
+  "keys": 500,
+  "ok": true,
+  "os": "Darwin",
+  "phases": [
+    {
+      "background": {},
+      "by_node": {
+        "node1": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 8.56,
+          "p95_ms": 27.874,
+          "p99_ms": 45.482,
+          "requests": 2590,
+          "requests_per_second": 258.208,
+          "seconds": 10.030666,
+          "successes": 2590
+        },
+        "node2": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 8.713,
+          "p95_ms": 32.584,
+          "p99_ms": 53.998,
+          "requests": 2408,
+          "requests_per_second": 240.064,
+          "seconds": 10.030666,
+          "successes": 2408
+        },
+        "node3": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 8.746,
+          "p95_ms": 32.488,
+          "p99_ms": 51.916,
+          "requests": 1607,
+          "requests_per_second": 160.209,
+          "seconds": 10.030666,
+          "successes": 1607
+        }
+      },
+      "by_operation": {
+        "decrypt": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 8.162,
+          "p95_ms": 29.795,
+          "p99_ms": 54.303,
+          "requests": 826,
+          "requests_per_second": 82.347,
+          "seconds": 10.030666,
+          "successes": 826
+        },
+        "decrypt-verify": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 8.69,
+          "p95_ms": 34.812,
+          "p99_ms": 48.675,
+          "requests": 826,
+          "requests_per_second": 82.347,
+          "seconds": 10.030666,
+          "successes": 826
+        },
+        "encrypt": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 7.298,
+          "p95_ms": 25.925,
+          "p99_ms": 49.861,
+          "requests": 826,
+          "requests_per_second": 82.347,
+          "seconds": 10.030666,
+          "successes": 826
+        },
+        "encrypt-keyring": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 17.443,
+          "p95_ms": 37.14,
+          "p99_ms": 69.11,
+          "requests": 826,
+          "requests_per_second": 82.347,
+          "seconds": 10.030666,
+          "successes": 826
+        },
+        "keys": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 5.984,
+          "p95_ms": 23.696,
+          "p99_ms": 43.392,
+          "requests": 825,
+          "requests_per_second": 82.248,
+          "seconds": 10.030666,
+          "successes": 825
+        },
+        "sign": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 8.119,
+          "p95_ms": 30.652,
+          "p99_ms": 43.864,
+          "requests": 827,
+          "requests_per_second": 82.447,
+          "seconds": 10.030666,
+          "successes": 827
+        },
+        "sign-encrypt": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 9.038,
+          "p95_ms": 28.126,
+          "p99_ms": 40.734,
+          "requests": 825,
+          "requests_per_second": 82.248,
+          "seconds": 10.030666,
+          "successes": 825
+        },
+        "verify": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 6.507,
+          "p95_ms": 28.215,
+          "p99_ms": 41.056,
+          "requests": 824,
+          "requests_per_second": 82.148,
+          "seconds": 10.030666,
+          "successes": 824
+        }
+      },
+      "clients": 8,
+      "duration": 10,
+      "error_types": {},
+      "errors": 0,
+      "leadership_change_seconds": [],
+      "p50_ms": 8.662,
+      "p95_ms": 30.501,
+      "p99_ms": 51.384,
+      "requests": 6605,
+      "requests_per_second": 658.481,
+      "rss": [
+        {
+          "plugin_total_kib": 44448,
+          "seconds": 0.01,
+          "vault_total_kib": 875952
+        },
+        {
+          "plugin_total_kib": 56336,
+          "seconds": 5.03,
+          "vault_total_kib": 893680
+        }
+      ],
+      "seconds": 10.030666,
+      "successes": 6605,
+      "windows": [
+        {
+          "p95_ms": 30.375,
+          "start_second": 0,
+          "successes": 6597
+        },
+        {
+          "p95_ms": 89.354,
+          "start_second": 10,
+          "successes": 8
+        }
+      ]
+    },
+    {
+      "background": {},
+      "by_node": {
+        "node1": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 22.283,
+          "p95_ms": 45.501,
+          "p99_ms": 76.788,
+          "requests": 4377,
+          "requests_per_second": 437.045,
+          "seconds": 10.014997,
+          "successes": 4377
+        },
+        "node2": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 22.932,
+          "p95_ms": 47.069,
+          "p99_ms": 75.198,
+          "requests": 4237,
+          "requests_per_second": 423.066,
+          "seconds": 10.014997,
+          "successes": 4237
+        },
+        "node3": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 22.995,
+          "p95_ms": 46.899,
+          "p99_ms": 76.676,
+          "requests": 3847,
+          "requests_per_second": 384.124,
+          "seconds": 10.014997,
+          "successes": 3847
+        }
+      },
+      "by_operation": {
+        "decrypt": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 22.157,
+          "p95_ms": 43.38,
+          "p99_ms": 67.197,
+          "requests": 1556,
+          "requests_per_second": 155.367,
+          "seconds": 10.014997,
+          "successes": 1556
+        },
+        "decrypt-verify": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 24.283,
+          "p95_ms": 47.995,
+          "p99_ms": 76.041,
+          "requests": 1558,
+          "requests_per_second": 155.567,
+          "seconds": 10.014997,
+          "successes": 1558
+        },
+        "encrypt": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 19.743,
+          "p95_ms": 38.201,
+          "p99_ms": 64.273,
+          "requests": 1559,
+          "requests_per_second": 155.667,
+          "seconds": 10.014997,
+          "successes": 1559
+        },
+        "encrypt-keyring": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 34.083,
+          "p95_ms": 65.082,
+          "p99_ms": 107.304,
+          "requests": 1558,
+          "requests_per_second": 155.567,
+          "seconds": 10.014997,
+          "successes": 1558
+        },
+        "keys": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 17.468,
+          "p95_ms": 34.975,
+          "p99_ms": 63.281,
+          "requests": 1558,
+          "requests_per_second": 155.567,
+          "seconds": 10.014997,
+          "successes": 1558
+        },
+        "sign": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 22.232,
+          "p95_ms": 42.46,
+          "p99_ms": 70.865,
+          "requests": 1556,
+          "requests_per_second": 155.367,
+          "seconds": 10.014997,
+          "successes": 1556
+        },
+        "sign-encrypt": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 24.232,
+          "p95_ms": 45.837,
+          "p99_ms": 81.588,
+          "requests": 1557,
+          "requests_per_second": 155.467,
+          "seconds": 10.014997,
+          "successes": 1557
+        },
+        "verify": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 20.407,
+          "p95_ms": 40.759,
+          "p99_ms": 65.572,
+          "requests": 1559,
+          "requests_per_second": 155.667,
+          "seconds": 10.014997,
+          "successes": 1559
+        }
+      },
+      "clients": 32,
+      "duration": 10,
+      "error_types": {},
+      "errors": 0,
+      "leadership_change_seconds": [],
+      "p50_ms": 22.729,
+      "p95_ms": 46.386,
+      "p99_ms": 76.041,
+      "requests": 12461,
+      "requests_per_second": 1244.234,
+      "rss": [
+        {
+          "plugin_total_kib": 58784,
+          "seconds": 0.02,
+          "vault_total_kib": 895808
+        },
+        {
+          "plugin_total_kib": 67680,
+          "seconds": 5.03,
+          "vault_total_kib": 897072
+        }
+      ],
+      "seconds": 10.014997,
+      "successes": 12461,
+      "windows": [
+        {
+          "p95_ms": 46.396,
+          "start_second": 0,
+          "successes": 12429
+        },
+        {
+          "p95_ms": 32.948,
+          "start_second": 10,
+          "successes": 32
+        }
+      ]
+    },
+    {
+      "background": {
+        "config": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 55.731,
+          "p95_ms": 71.719,
+          "p99_ms": 73.978,
+          "requests": 24,
+          "requests_per_second": 0.199,
+          "seconds": 120.317777,
+          "successes": 24
+        },
+        "inventory": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 193.873,
+          "p95_ms": 232.12,
+          "p99_ms": 232.12,
+          "requests": 12,
+          "requests_per_second": 0.1,
+          "seconds": 120.317777,
+          "successes": 12
+        },
+        "rotate": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 306.986,
+          "p95_ms": 346.026,
+          "p99_ms": 346.026,
+          "requests": 4,
+          "requests_per_second": 0.033,
+          "seconds": 120.317777,
+          "successes": 4
+        }
+      },
+      "by_node": {
+        "node1": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 16.23,
+          "p95_ms": 32.987,
+          "p99_ms": 52.315,
+          "requests": 51494,
+          "requests_per_second": 427.983,
+          "seconds": 120.317777,
+          "successes": 51494
+        },
+        "node2": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 16.747,
+          "p95_ms": 33.87,
+          "p99_ms": 53.673,
+          "requests": 49877,
+          "requests_per_second": 414.544,
+          "seconds": 120.317777,
+          "successes": 49877
+        },
+        "node3": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 16.727,
+          "p95_ms": 33.926,
+          "p99_ms": 52.97,
+          "requests": 49927,
+          "requests_per_second": 414.959,
+          "seconds": 120.317777,
+          "successes": 49927
+        }
+      },
+      "by_operation": {
+        "decrypt": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 16.096,
+          "p95_ms": 25.596,
+          "p99_ms": 45.331,
+          "requests": 18916,
+          "requests_per_second": 157.217,
+          "seconds": 120.317777,
+          "successes": 18916
+        },
+        "decrypt-verify": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 18.181,
+          "p95_ms": 30.621,
+          "p99_ms": 53.849,
+          "requests": 18908,
+          "requests_per_second": 157.151,
+          "seconds": 120.317777,
+          "successes": 18908
+        },
+        "encrypt": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 14.246,
+          "p95_ms": 23.291,
+          "p99_ms": 40.161,
+          "requests": 18913,
+          "requests_per_second": 157.192,
+          "seconds": 120.317777,
+          "successes": 18913
+        },
+        "encrypt-keyring": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 29.632,
+          "p95_ms": 44.089,
+          "p99_ms": 74.317,
+          "requests": 18909,
+          "requests_per_second": 157.159,
+          "seconds": 120.317777,
+          "successes": 18909
+        },
+        "keys": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 12.109,
+          "p95_ms": 21.598,
+          "p99_ms": 45.168,
+          "requests": 18911,
+          "requests_per_second": 157.175,
+          "seconds": 120.317777,
+          "successes": 18911
+        },
+        "sign": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 16.382,
+          "p95_ms": 26.343,
+          "p99_ms": 47.533,
+          "requests": 18916,
+          "requests_per_second": 157.217,
+          "seconds": 120.317777,
+          "successes": 18916
+        },
+        "sign-encrypt": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 18.339,
+          "p95_ms": 30.967,
+          "p99_ms": 54.228,
+          "requests": 18912,
+          "requests_per_second": 157.184,
+          "seconds": 120.317777,
+          "successes": 18912
+        },
+        "verify": {
+          "error_types": {},
+          "errors": 0,
+          "p50_ms": 14.379,
+          "p95_ms": 24.205,
+          "p99_ms": 45.673,
+          "requests": 18913,
+          "requests_per_second": 157.192,
+          "seconds": 120.317777,
+          "successes": 18913
+        }
+      },
+      "clients": 24,
+      "duration": 120,
+      "error_types": {},
+      "errors": 0,
+      "leadership_change_seconds": [],
+      "p50_ms": 16.57,
+      "p95_ms": 33.618,
+      "p99_ms": 52.998,
+      "requests": 151298,
+      "requests_per_second": 1257.487,
+      "rss": [
+        {
+          "plugin_total_kib": 76032,
+          "seconds": 0.02,
+          "vault_total_kib": 898080
+        },
+        {
+          "plugin_total_kib": 77792,
+          "seconds": 5.32,
+          "vault_total_kib": 898576
+        },
+        {
+          "plugin_total_kib": 79952,
+          "seconds": 10.4,
+          "vault_total_kib": 899072
+        },
+        {
+          "plugin_total_kib": 81280,
+          "seconds": 15.72,
+          "vault_total_kib": 899408
+        },
+        {
+          "plugin_total_kib": 82896,
+          "seconds": 20.8,
+          "vault_total_kib": 899696
+        },
+        {
+          "plugin_total_kib": 86544,
+          "seconds": 26.09,
+          "vault_total_kib": 900016
+        },
+        {
+          "plugin_total_kib": 91008,
+          "seconds": 31.41,
+          "vault_total_kib": 913296
+        },
+        {
+          "plugin_total_kib": 92752,
+          "seconds": 36.7,
+          "vault_total_kib": 913440
+        },
+        {
+          "plugin_total_kib": 95776,
+          "seconds": 41.77,
+          "vault_total_kib": 917952
+        },
+        {
+          "plugin_total_kib": 97312,
+          "seconds": 47.04,
+          "vault_total_kib": 918192
+        },
+        {
+          "plugin_total_kib": 99024,
+          "seconds": 52.11,
+          "vault_total_kib": 918400
+        },
+        {
+          "plugin_total_kib": 99712,
+          "seconds": 57.3,
+          "vault_total_kib": 918656
+        },
+        {
+          "plugin_total_kib": 104272,
+          "seconds": 62.75,
+          "vault_total_kib": 919744
+        },
+        {
+          "plugin_total_kib": 104880,
+          "seconds": 67.96,
+          "vault_total_kib": 919952
+        },
+        {
+          "plugin_total_kib": 105536,
+          "seconds": 73.02,
+          "vault_total_kib": 920144
+        },
+        {
+          "plugin_total_kib": 107280,
+          "seconds": 78.29,
+          "vault_total_kib": 920320
+        },
+        {
+          "plugin_total_kib": 107616,
+          "seconds": 83.36,
+          "vault_total_kib": 920592
+        },
+        {
+          "plugin_total_kib": 108336,
+          "seconds": 88.57,
+          "vault_total_kib": 920720
+        },
+        {
+          "plugin_total_kib": 111360,
+          "seconds": 93.95,
+          "vault_total_kib": 922000
+        },
+        {
+          "plugin_total_kib": 111536,
+          "seconds": 99.23,
+          "vault_total_kib": 922144
+        },
+        {
+          "plugin_total_kib": 111680,
+          "seconds": 104.32,
+          "vault_total_kib": 922304
+        },
+        {
+          "plugin_total_kib": 111808,
+          "seconds": 109.55,
+          "vault_total_kib": 922496
+        },
+        {
+          "plugin_total_kib": 112064,
+          "seconds": 114.64,
+          "vault_total_kib": 922656
+        },
+        {
+          "plugin_total_kib": 113888,
+          "seconds": 119.89,
+          "vault_total_kib": 922848
+        }
+      ],
+      "seconds": 120.317777,
+      "successes": 151298,
+      "windows": [
+        {
+          "p95_ms": 30.347,
+          "start_second": 0,
+          "successes": 13545
+        },
+        {
+          "p95_ms": 39.312,
+          "start_second": 10,
+          "successes": 10886
+        },
+        {
+          "p95_ms": 31.564,
+          "start_second": 20,
+          "successes": 13046
+        },
+        {
+          "p95_ms": 33.804,
+          "start_second": 30,
+          "successes": 12542
+        },
+        {
+          "p95_ms": 31.022,
+          "start_second": 40,
+          "successes": 13412
+        },
+        {
+          "p95_ms": 31.184,
+          "start_second": 50,
+          "successes": 13015
+        },
+        {
+          "p95_ms": 31.64,
+          "start_second": 60,
+          "successes": 13318
+        },
+        {
+          "p95_ms": 31.472,
+          "start_second": 70,
+          "successes": 13461
+        },
+        {
+          "p95_ms": 31.585,
+          "start_second": 80,
+          "successes": 13113
+        },
+        {
+          "p95_ms": 53.201,
+          "start_second": 90,
+          "successes": 9519
+        },
+        {
+          "p95_ms": 35.734,
+          "start_second": 100,
+          "successes": 12389
+        },
+        {
+          "p95_ms": 32.817,
+          "start_second": 110,
+          "successes": 13028
+        },
+        {
+          "p95_ms": 343.291,
+          "start_second": 120,
+          "successes": 24
+        }
+      ]
+    }
+  ],
+  "plugin_sha256": "28e0e7f5818ba75f5221e27f13796278c49b7b90c89d031e55d6d22bccf6250a",
+  "profile": "pqc-hybrid",
+  "setup": [
+    {
+      "concurrency": 8,
+      "error_types": {},
+      "errors": 0,
+      "operation": "generate",
+      "p50_ms": 618.355,
+      "p95_ms": 742.845,
+      "p99_ms": 797.144,
+      "requests": 500,
+      "requests_per_second": 12.636,
+      "seconds": 39.568852,
+      "successes": 500
+    }
+  ],
+  "started_utc": "2026-12-17T16:54:39.091275+00:00",
+  "tls": true,
+  "vault": "v2.2.2+ent",
+  "version": "v0.3.0-dev",
+  "voters": 3
+}

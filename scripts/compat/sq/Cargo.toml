@@ -1,0 +1,10 @@
+[package]
+name = "sq-peer"
+version = "0.0.0"
+edition = "2021"
+publish = false
+[[bin]]
+name = "sq-peer"
+path = "peer.rs"
+[dependencies]
+sequoia-openpgp = { version = "=2.6.0", default-features = false, features = ["crypto-rust", "allow-experimental-crypto", "allow-variable-time-crypto"] }
